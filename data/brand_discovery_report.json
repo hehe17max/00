@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "provider": "ddgs",
   "queries": [
     "奥睿科 ORICO 数码配件 官网",
@@ -11,8 +11,8 @@
     "佳达隆 Gateron 轴体 官网",
     "TTC 正牌科电 轴体 官网"
   ],
-  "results_scanned": 42,
-  "candidate_sites_checked": 24,
+  "results_scanned": 35,
+  "candidate_sites_checked": 16,
   "new_candidates": 0,
   "auto_promoted": 0,
   "approved_promoted": 0,
@@ -20,12 +20,17 @@
   "errors": [
     {
       "stage": "ddgs",
-      "query": "奥睿科 ORICO 数码配件 官网",
+      "query": "凯华 Kailh 轴体 官网",
       "error": "No results found."
     },
     {
       "stage": "ddgs",
       "query": "佳达隆 Gateron 轴体 官网",
+      "error": "No results found."
+    },
+    {
+      "stage": "ddgs",
+      "query": "TTC 正牌科电 轴体 官网",
       "error": "No results found."
     }
   ]
