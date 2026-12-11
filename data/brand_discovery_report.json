@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "provider": "ddgs",
   "queries": [
-    "漫步者 官网",
-    "狼蛛 AULA 键盘 官网",
-    "北通 游戏手柄 官网",
-    "八位堂 8BitDo 手柄 官网",
-    "飞智 游戏手柄 官网",
-    "盖世小鸡 GameSir 手柄 官网",
-    "莱仕达 PXN 手柄 官网",
-    "墨将 手柄 官网"
+    "奥睿科 ORICO 数码配件 官网",
+    "品胜 PISEN 数码配件 官网",
+    "倍思 数码配件 官网",
+    "摩米士 MOMAX 配件 官网",
+    "京东京造 外设 官网",
+    "凯华 Kailh 轴体 官网",
+    "佳达隆 Gateron 轴体 官网",
+    "TTC 正牌科电 轴体 官网"
   ],
-  "results_scanned": 59,
-  "candidate_sites_checked": 21,
+  "results_scanned": 45,
+  "candidate_sites_checked": 10,
   "new_candidates": 0,
   "auto_promoted": 0,
   "approved_promoted": 0,
@@ -20,7 +20,17 @@
   "errors": [
     {
       "stage": "ddgs",
-      "query": "狼蛛 AULA 键盘 官网",
+      "query": "倍思 数码配件 官网",
+      "error": "No results found."
+    },
+    {
+      "stage": "ddgs",
+      "query": "京东京造 外设 官网",
+      "error": "No results found."
+    },
+    {
+      "stage": "ddgs",
+      "query": "TTC 正牌科电 轴体 官网",
       "error": "No results found."
     }
   ]
