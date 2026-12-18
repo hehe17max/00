@@ -1,17 +1,27 @@
 {
   "date": "2026-12-18",
   "mode": "fast",
-  "discovered": 1,
-  "updated": 111,
-  "images_added": 1,
-  "rechecked": 117,
-  "conflicts_before": 1807,
-  "conflicts": 2,
+  "discovered": 0,
+  "updated": 97,
+  "images_added": 2,
+  "rechecked": 108,
+  "conflicts_before": 1809,
+  "conflicts": 0,
   "errors": [
     {
-      "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-sc390",
-      "error": "404 Client Error: Not Found for url: https://aulagear.com/products/aula-sc390"
+      "brand": "EKSA",
+      "url": "https://www.eksa.net/products/eksa-e1000-v2-rgb-wired-gaming-headset",
+      "error": "404 Client Error: Not Found for url: https://www.eksa.net/products/eksa-e1000-v2-rgb-wired-gaming-headset"
+    },
+    {
+      "brand": "LUMINKEY",
+      "url": "https://www.luminkey.com/products/nova-mini-barebone-keyboard",
+      "error": "404 Client Error: Not Found for url: https://www.luminkey.com/products/nova-mini-barebone-keyboard"
+    },
+    {
+      "brand": "Dygma",
+      "url": "https://dygma.com/products/dygma-raise-2-dpo",
+      "error": "404 Client Error: Not Found for url: https://dygma.com/products/dygma-raise-2-dpo"
     },
     {
       "product": "ATK ATK A87 Ultra键盘",
@@ -138,12 +148,48 @@
       "error": "HTTPSConnectionPool(host='www.atk-gear.com', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVeri"
     },
     {
-      "product": "ATK RS6+磁轴键盘",
-      "error": "HTTPSConnectionPool(host='www.atkgear.com.cn', port=443): Max retries exceeded with url: /about (Caused by ConnectTimeou"
+      "product": "Glorious Model D 2 PRO",
+      "error": "404 Client Error: Not Found for url: https://www.gloriousgaming.com/products/model-d-2-pro-4k8k-mouse-gmp-2-stitched-clo"
     },
     {
-      "product": "VXE VXE V75X键盘",
-      "error": "HTTPSConnectionPool(host='www.atkgear.com.cn', port=443): Max retries exceeded with url: /about (Caused by ConnectTimeou"
+      "product": "EWEADN ALPHA 7",
+      "error": "404 Client Error: Not Found for url: https://www.eweadn.com/products/eweadn-x-exx-alpha-7-gaming-mouse"
+    },
+    {
+      "product": "QCY T17",
+      "error": "404 Client Error: Not Found for url: https://www.qcy.com/products/qcy-t17"
+    },
+    {
+      "product": "QCY Earbuds Cleaning Pen",
+      "error": "404 Client Error: Not Found for url: https://www.qcy.com/products/white-retractable-dual-tip-2nd-generation-earbuds-clea"
+    },
+    {
+      "product": "Contour Design Travel Kit RollerMouse",
+      "error": "404 Client Error: Not Found for url: https://www.contourdesign.com/product/contour-travel-kit-red-wireless"
+    },
+    {
+      "product": "EKSA E5000 Pro",
+      "error": "404 Client Error: Not Found for url: https://www.eksa.net/products/eksa%C2%AE-e5000-pro-headset-cable"
+    },
+    {
+      "product": "Dareu CK98PRO",
+      "error": "404 Client Error: Not Found for url: https://dareu.com/en-eu/products/dareu-ck98pro-wholesale-tri-mode-mechanical-keyboa"
+    },
+    {
+      "product": "Dareu CK98Ultra",
+      "error": "404 Client Error: Not Found for url: https://dareu.com/products/dareu-ck98pro-wholesale-tri-mode-mechanical-keyboard-wit"
+    },
+    {
+      "product": "1MORE SonoFlow Pro",
+      "error": "404 Client Error: Not Found for url: https://usa.1more.com/products/1more-sonoflow-pro-wireless-anc-over-ear-headphones-"
+    },
+    {
+      "product": "Aula Gear AULA SC800",
+      "error": "404 Client Error: Not Found for url: https://aulagear.com/products/aula-sc800-gaming-mouse"
+    },
+    {
+      "product": "1MORE S50",
+      "error": "404 Client Error: Not Found for url: https://usa.1more.com/products/s50-e1009-1"
     }
   ],
   "brand_stats": {
@@ -153,7 +199,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 4.9
+      "seconds": 5.4
     },
     "1stPlayer": {
       "found": 0,
@@ -201,7 +247,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 1.9
+      "seconds": 1.8
     },
     "Angry Miao": {
       "found": 0,
@@ -239,7 +285,7 @@
       "found": 191,
       "subset": 28,
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "images": 0,
       "seconds": 12.7
     },
@@ -249,15 +295,15 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 8.6
+      "seconds": 43.2
     },
     "Baseus": {
       "found": 243,
       "subset": 28,
       "new": 0,
-      "updated": 6,
+      "updated": 3,
       "images": 0,
-      "seconds": 5.7
+      "seconds": 6.1
     },
     "Betop": {
       "found": 0,
@@ -305,7 +351,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 47.9
+      "seconds": 41.0
     },
     "Darmoshark": {
       "found": 23,
@@ -313,7 +359,7 @@
       "new": 0,
       "updated": 12,
       "images": 0,
-      "seconds": 5.6
+      "seconds": 5.9
     },
     "DELUX": {
       "found": 0,
@@ -345,7 +391,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 57.2
+      "seconds": 57.4
     },
     "EasySMX": {
       "found": 0,
@@ -361,15 +407,15 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 37.3
+      "seconds": 41.7
     },
     "EKSA": {
       "found": 28,
       "subset": 28,
-      "new": 1,
+      "new": 0,
       "updated": 0,
-      "images": 1,
-      "seconds": 7.2
+      "images": 0,
+      "seconds": 6.0
     },
     "Fenda": {
       "found": 0,
@@ -463,9 +509,9 @@
       "found": 48,
       "subset": 28,
       "new": 0,
-      "updated": 0,
+      "updated": 3,
       "images": 0,
-      "seconds": 8.5
+      "seconds": 8.0
     },
     "HIFIMAN": {
       "found": 55,
@@ -473,7 +519,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 4.3
+      "seconds": 4.2
     },
     "HiVi": {
       "found": 0,
@@ -535,9 +581,9 @@
       "found": 56,
       "subset": 28,
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "images": 0,
-      "seconds": 7.6
+      "seconds": 8.2
     },
     "Inphic": {
       "found": 0,
@@ -559,9 +605,9 @@
       "found": 24,
       "subset": 24,
       "new": 0,
-      "updated": 15,
+      "updated": 12,
       "images": 0,
-      "seconds": 6.6
+      "seconds": 6.7
     },
     "KZZI": {
       "found": 15,
@@ -569,15 +615,15 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 14.6
+      "seconds": 15.2
     },
     "LAMZU": {
-      "found": 154,
+      "found": 156,
       "subset": 28,
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 6.6
+      "seconds": 6.5
     },
     "LANGTU": {
       "found": 0,
@@ -615,9 +661,9 @@
       "found": 87,
       "subset": 28,
       "new": 0,
-      "updated": 2,
+      "updated": 0,
       "images": 0,
-      "seconds": 6.6
+      "seconds": 6.7
     },
     "MaoKing": {
       "found": 0,
@@ -639,9 +685,9 @@
       "found": 48,
       "subset": 28,
       "new": 0,
-      "updated": 0,
+      "updated": 6,
       "images": 0,
-      "seconds": 10.8
+      "seconds": 9.3
     },
     "Meizu": {
       "found": 0,
@@ -681,7 +727,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 7.7
+      "seconds": 4.5
     },
     "NANK": {
       "found": 0,
@@ -753,7 +799,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 5.9
+      "seconds": 6.3
     },
     "QLS Audio": {
       "found": 0,
@@ -785,7 +831,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 7.3
+      "seconds": 6.6
     },
     "Rose Technics": {
       "found": 0,
@@ -879,9 +925,9 @@
       "found": 60,
       "subset": 28,
       "new": 0,
-      "updated": 11,
+      "updated": 9,
       "images": 0,
-      "seconds": 4.5
+      "seconds": 5.1
     },
     "Subor": {
       "found": 0,
@@ -969,7 +1015,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 0.4
+      "seconds": 0.3
     },
     "TRUTHEAR": {
       "found": 0,
@@ -1001,7 +1047,7 @@
       "new": 0,
       "updated": 12,
       "images": 0,
-      "seconds": 6.5
+      "seconds": 6.3
     },
     "vivo": {
       "found": 0,
@@ -1017,7 +1063,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 6.7
+      "seconds": 9.8
     },
     "WOB": {
       "found": 0,
@@ -1161,15 +1207,15 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 8.0
+      "seconds": 9.1
     },
     "AULA Official Store": {
       "found": 33,
       "subset": 28,
       "new": 0,
-      "updated": 24,
+      "updated": 22,
       "images": 0,
-      "seconds": 9.3
+      "seconds": 8.9
     },
     "Bang & Olufsen": {
       "found": 0,
@@ -1257,7 +1303,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 12.7
+      "seconds": 6.6
     },
     "Cooler Master": {
       "found": 0,
@@ -1273,7 +1319,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 20.6
+      "seconds": 16.9
     },
     "Creative": {
       "found": 0,
@@ -1316,12 +1362,12 @@
       "seconds": 0.0
     },
     "Dygma": {
-      "found": 140,
+      "found": 141,
       "subset": 28,
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 6.8
+      "seconds": 7.9
     },
     "Dynaudio": {
       "found": 0,
@@ -1361,7 +1407,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 11.1
+      "seconds": 11.3
     },
     "Filco": {
       "found": 0,
@@ -1404,12 +1450,12 @@
       "seconds": 0.0
     },
     "G-Wolves": {
-      "found": 69,
+      "found": 71,
       "subset": 28,
       "new": 0,
-      "updated": 1,
+      "updated": 0,
       "images": 0,
-      "seconds": 7.5
+      "seconds": 6.3
     },
     "Genelec": {
       "found": 0,
@@ -1428,12 +1474,12 @@
       "seconds": 0.0
     },
     "Glorious": {
-      "found": 524,
+      "found": 521,
       "subset": 28,
       "new": 0,
-      "updated": 23,
+      "updated": 0,
       "images": 0,
-      "seconds": 10.1
+      "seconds": 11.2
     },
     "Google Nest": {
       "found": 0,
@@ -1457,7 +1503,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 7.2
+      "seconds": 7.9
     },
     "HHKB": {
       "found": 0,
@@ -1481,7 +1527,7 @@
       "new": 0,
       "updated": 3,
       "images": 0,
-      "seconds": 6.5
+      "seconds": 6.2
     },
     "iBUYPOWER®": {
       "found": 0,
@@ -1489,7 +1535,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 0.1
+      "seconds": 0.2
     },
     "ikbc": {
       "found": 0,
@@ -1505,7 +1551,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 6.0
+      "seconds": 6.3
     },
     "Jamo": {
       "found": 0,
@@ -1529,7 +1575,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 31.9
+      "seconds": 33.0
     },
     "JVC": {
       "found": 0,
@@ -1564,12 +1610,12 @@
       "seconds": 0.0
     },
     "Keychron": {
-      "found": 674,
+      "found": 673,
       "subset": 28,
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 20.2
+      "seconds": 25.2
     },
     "Kinetic Labs": {
       "found": 0,
@@ -1577,7 +1623,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 0.8
+      "seconds": 1.0
     },
     "Klipsch": {
       "found": 0,
@@ -1633,7 +1679,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 6.4
+      "seconds": 6.5
     },
     "Marantz": {
       "found": 0,
@@ -1665,7 +1711,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 9.0
+      "seconds": 10.5
     },
     "Microsoft": {
       "found": 0,
@@ -1713,7 +1759,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 5.7
+      "seconds": 9.8
     },
     "Naim": {
       "found": 0,
@@ -1801,7 +1847,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 29.6
+      "seconds": 31.0
     },
     "Realforce": {
       "found": 0,
@@ -1873,7 +1919,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 7.1
+      "seconds": 8.5
     },
     "Tannoy": {
       "found": 0,
@@ -1897,7 +1943,7 @@
       "new": 0,
       "updated": 0,
       "images": 0,
-      "seconds": 6.0
+      "seconds": 6.3
     },
     "Tesoro": {
       "found": 0,
@@ -2007,8 +2053,8 @@
   "rejected": [
     {
       "brand": "1MORE",
-      "url": "https://usa.1more.com/products/1more-clip-s20-ultra",
-      "name": "1MORE Clip S20 Ultra",
+      "url": "https://usa.1more.com/products/1more-open-fit-s10s",
+      "name": "1MORE Open-Fit S10s",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2019,37 +2065,25 @@
     },
     {
       "brand": "1MORE",
-      "url": "https://usa.1more.com/products/1more-open-fit-s10s",
-      "name": "1MORE Open-Fit S10s",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "1MORE",
       "url": "https://usa.1more.com/products/1more-classic-hq36",
       "name": "1MORE Classic HQ36",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "1MORE",
-      "url": "https://usa.1more.com/products/1more-sonoflow-max-hq60",
-      "name": "1MORE SonoFlow HQ60",
+      "url": "https://usa.1more.com/products/1more-clip-s20-ultra",
+      "name": "1MORE Clip S20 Ultra",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/mouse/f1-extreme",
+      "url": "https://www.atkgear.com.cn/keyboard/atk68-rx",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/mouse/mad-r",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/accessories/leviatan-mousepad",
+      "url": "https://www.atkgear.com.cn/keyboard/atk-a87",
       "name": null,
       "reason": "missing_product_name"
     },
@@ -2061,67 +2095,61 @@
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/keyboard/atk-rs7v2",
+      "url": "https://www.atkgear.com.cn/accessories/atk-jianmao",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/mouse/x1",
+      "url": "https://www.atkgear.com.cn/accessories/atk-nana",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/mouse/atk-duckbill",
+      "url": "https://www.atkgear.com.cn/keyboard/atk-75",
+      "name": "支持V HUB",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "ATK",
+      "url": "https://www.atkgear.com.cn/mouse/f1",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/accessories/atk-meng",
+      "url": "https://www.atkgear.com.cn/keyboard/atk68-v3",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/keyboard/atk-Hex80",
+      "url": "https://www.atkgear.com.cn/accessories/atk-axe",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/accessories/atk-shouhanbao",
+      "url": "https://www.atkgear.com.cn/accessories/leviatan-mousepad",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/keyboard/rs7",
+      "url": "https://www.atkgear.com.cn/keyboard/leviatan-edge60",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "ATK",
-      "url": "https://www.atkgear.com.cn/mouse/leviatan-mouse",
+      "url": "https://www.atkgear.com.cn/accessories/nano-1k-receiver",
       "name": null,
       "reason": "missing_product_name"
-    },
-    {
-      "brand": "ATTACK SHARK",
-      "url": "https://attackshark.com/products/attackshark-acrylic-wrist-rest-cnc-palm-rest-transparent-astronaut-punk",
-      "name": "ATTACK SHARK Acrylic Wrist Rest with Pattern",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "ATTACK SHARK",
-      "url": "https://attackshark.com/products/attack-shark-sk04-119-keys-forged-carbon-crystal-keycaps-ansi-iso",
-      "name": "ATTACK SHARK SK04 119 Keys Forged Carbon Crystal Keycaps, ANSI/ISO",
-      "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "AULA",
-      "url": "https://www.aulastar.com/accessories/999.html",
+      "url": "https://www.aulastar.com/accessories/1004.html",
       "name": "AULA",
       "reason": "not_a_specific_product_page"
     },
@@ -2133,19 +2161,7 @@
     },
     {
       "brand": "AULA",
-      "url": "https://www.aulastar.com/accessories/1004.html",
-      "name": "AULA",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "AULA",
       "url": "https://www.aulastar.com/accessories/1001.html",
-      "name": "AULA",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "AULA",
-      "url": "https://www.aulastar.com/accessories/1005.html",
       "name": "AULA",
       "reason": "not_a_specific_product_page"
     },
@@ -2157,14 +2173,14 @@
     },
     {
       "brand": "AULA",
-      "url": "https://www.aulastar.com/keyboard/1051.html",
-      "name": "NOVA98",
+      "url": "https://www.aulastar.com/accessories/1005.html",
+      "name": "AULA",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "AULA",
-      "url": "https://www.aulastar.com/accessories/1003.html",
-      "name": "AULA",
+      "url": "https://www.aulastar.com/keyboard/1051.html",
+      "name": "NOVA98",
       "reason": "not_a_specific_product_page"
     },
     {
@@ -2175,9 +2191,27 @@
     },
     {
       "brand": "AULA",
+      "url": "https://www.aulastar.com/accessories/999.html",
+      "name": "AULA",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "AULA",
       "url": "https://www.aulastar.com/accessories/1000.html",
       "name": "AULA",
       "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "AULA",
+      "url": "https://www.aulastar.com/accessories/1003.html",
+      "name": "AULA",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "Baseus",
+      "url": "https://www.baseus.com/products/frostcore-fast-charging-data-cable-usb-c-to-usb-c-100w",
+      "name": "Baseus FrostCore Fast Charging Data Cable USB-C to USB-C 100W",
+      "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
@@ -2187,62 +2221,62 @@
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/blade-h1-digital-display-power-bank-20000mah-100w",
-      "name": "Baseus Blade H1 Digital Display Power Bank 20000mAh 100W",
+      "url": "https://www.baseus.com/products/airpow-power-bank-20w-20000mah",
+      "name": "Baseus Airpow Power Bank 20W 20000mAh",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/enerfill-fh21-desktop-charging-station-4c-2u-120w",
-      "name": "Baseus EnerFill FH21 Desktop Charging Station 4C+2U 120W",
+      "url": "https://www.baseus.com/products/picogo-air-am72-magnetic-power-bank-qi2-5000mah-25w",
+      "name": "Baseus PicoGo Air AM72 Magnetic Power Bank Qi2 5000mAh 25W",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/fall-prime-day-sale-complete-lineup-bundle-box",
-      "name": "Baseus Fall Prime Day Sale Complete Lineup Bundle Box",
+      "url": "https://www.baseus.com/products/picogo-am52-with-built-in-cable-power-bank-picogo-ah1-fast-charger-3c-u-140w-bundle",
+      "name": "Baseus PicoGo AM52 With Built-in Cable 10000mAh Power Bank + PicoGo AH11 3C+U 140W Charger Bundle",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/usb-a-usb-c-car-charger-65w",
-      "name": "Baseus USB-A+USB-C Car Charger 65W",
+      "url": "https://www.baseus.com/products/enercore-cr11-power-bank-with-retractable-cable-10000mah-45w",
+      "name": "Baseus EnerCore CR11 Power Bank with Retractable Cable 10000mAh 45W",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/usb-a-usb-c-car-charger-40w",
-      "name": "Baseus USB-A+USB-C Car Charger 40W",
+      "url": "https://www.baseus.com/products/picogo-af21-3-in-1-qi2-2-wireless-charger",
+      "name": "Baseus PicoGo AF21 3-in-1 Qi2.2 Wireless Charger",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/gan5-pro-3-ports-fast-charger-65w",
-      "name": "Baseus Gan5 Pro 3 Ports Fast Charger 65W",
+      "url": "https://www.baseus.com/products/blade-fast-charging-power-strip-2ac-1u-3c-140w",
+      "name": "Baseus Blade Power Strip 2AC+1U+3C 140W",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/gan3-pro-6-ports-power-strip-100w",
-      "name": "Baseus PowerCombo GaN3 Pro 6 Ports Power Strip 100W",
+      "url": "https://www.baseus.com/products/17-in-1-pro-4-monitor-docking-station",
+      "name": "Baseus 17 in 1 Pro 4 Monitors Docking Station",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/picogo-gan-usb-c-charger-45w",
-      "name": "Baseus PicoGo GaN USB-C Charger 45W",
+      "url": "https://www.baseus.com/products/picogo-ar11-power-bank-with-dual-cables-10000mah-45w",
+      "name": "Baseus PicoGo AR11 Power Bank with Dual Cables 10000mAh 45W",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Baseus",
-      "url": "https://www.baseus.com/products/frostcore-fast-charging-data-cable-usb-c-to-usb-c-100w",
-      "name": "Baseus FrostCore Fast Charging Data Cable USB-C to USB-C 100W",
+      "url": "https://www.baseus.com/products/security-h1-homestation",
+      "name": "Baseus Security H1 HomeStation",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Dareu",
-      "url": "https://dareu.com/products/dareu-a68-wired-aluminum-magnetic-switch-mechanical-keyboard-waterproof/",
-      "name": "DAREU A68 | Wired Aluminum Magnetic Switch Keyboard, Waterproof",
+      "url": "https://dareu.com/products/dareu-ek60-he-gaming-keyboard-wired-0-01mm-rt-accuracy-adjustable-8000hz-polling-rgb/",
+      "name": "DAREU EK60 HE | Wired 8000Hz Magnetic Gaming Keyboard with 0.01mm Adjustable RT",
       "reason": "missing_product_structured_data"
     },
     {
@@ -2253,32 +2287,8 @@
     },
     {
       "brand": "Dareu",
-      "url": "https://dareu.com/products/dareu-ek60-he-gaming-keyboard-wired-0-01mm-rt-accuracy-adjustable-8000hz-polling-rgb/",
-      "name": "DAREU EK60 HE | Wired 8000Hz Magnetic Gaming Keyboard with 0.01mm Adjustable RT",
-      "reason": "missing_product_structured_data"
-    },
-    {
-      "brand": "Dareu",
-      "url": "https://dareu.com/products/dareu-cool68-pro/",
-      "name": "DAREU COOL68 Pro | 8K Wired Aluminum Gaming Keyboard with Quick-Swap Modular Design",
-      "reason": "missing_product_structured_data"
-    },
-    {
-      "brand": "Dareu",
-      "url": "https://dareu.com/products/dareu-ae6-8k-mouse/",
-      "name": "DAREU AE6 Pro | Tri-Mode Dual 8K Keel Structure Gaming Mouse with Charging Dock",
-      "reason": "missing_product_structured_data"
-    },
-    {
-      "brand": "Dareu",
-      "url": "https://dareu.com/products/dareu-cool68/",
-      "name": "DAREU COOL68 | Hot-Swap Magnetic Gaming Keyboard with 0.01mm RT",
-      "reason": "missing_product_structured_data"
-    },
-    {
-      "brand": "Dareu",
-      "url": "https://dareu.com/products/a87l-wired-mechanical-keyboard/",
-      "name": "DAREU A87L Wired | TKL 87-Key Hot-Swap Gaming Keyboard",
+      "url": "https://dareu.com/products/dareu-a980pro-pro-max/",
+      "name": "DAREU A980 Pro Max | Tri-Mode Gaming Mouse with Magnesium Buttons and TFT Display",
       "reason": "missing_product_structured_data"
     },
     {
@@ -2289,74 +2299,50 @@
     },
     {
       "brand": "Dareu",
-      "url": "https://dareu.com/products/dareu-flex-75-tri-mode-keyboard/",
-      "name": "DAREU Flex 75 | Tri-Mode RGB Gasket Keyboard with Knob",
+      "url": "https://dareu.com/products/dareu-ultra-68-dual-mode-gaming-keyboard-magnetic-inductive-switches-custom-display-8k-polling-rate/",
+      "name": "DAREU ULTRA 68 | Dual-Mode 8K Gaming Keyboard with Custom Display",
       "reason": "missing_product_structured_data"
     },
     {
       "brand": "Dareu",
-      "url": "https://dareu.com/products/dareu-shell-98-gasket-mechanical-keyboard-triple-mode-hot-swap-rgb-keyboard-for-office-gaming/",
-      "name": "DAREU Shell 98 | Tri-Mode Hot-Swap Gasket RGB Keyboard for Office and Gaming",
+      "url": "https://dareu.com/products/dareu-ek87pro-wireless-gaming-keyboard/",
+      "name": "DAREU EK87 Pro | TKL 87-Key Wireless RGB Hot-Swap Gaming Keyboard",
+      "reason": "missing_product_structured_data"
+    },
+    {
+      "brand": "Dareu",
+      "url": "https://dareu.com/products/dareu-a3-max-53mm-drivers-100-hours-battery-magnetic-charging-dock-dual-mode-wireless/",
+      "name": "DAREU A3 Max | Dual-Mode Wireless Gaming Headset with 53mm Drivers and Charging Dock",
+      "reason": "missing_product_structured_data"
+    },
+    {
+      "brand": "Dareu",
+      "url": "https://dareu.com/products/dareu-a3-stylish-gaming-headset-with-ultra-low-latency-for-competitive-play/",
+      "name": "DAREU A3 / A3 Pro | Wireless Gaming Headset with Ultra-Low Latency",
+      "reason": "missing_product_structured_data"
+    },
+    {
+      "brand": "Dareu",
+      "url": "https://dareu.com/products/dareu-neo84-wireless-low-profile-mechanical-keyboard/",
+      "name": "DAREU x CUTIEQ NEO84 | Tri-Mode Wireless Low-Profile Mechanical Keyboard",
+      "reason": "missing_product_structured_data"
+    },
+    {
+      "brand": "Dareu",
+      "url": "https://dareu.com/products/dareu-a68-wired-aluminum-magnetic-switch-mechanical-keyboard-waterproof/",
+      "name": "DAREU A68 | Wired Aluminum Magnetic Switch Keyboard, Waterproof",
       "reason": "missing_product_structured_data"
     },
     {
       "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/hi-click-silver-white/",
-      "name": "Hi Click Silver White",
+      "url": "https://www.durgod.com/product/echo-pbt-keycapsshine-though-104-us/",
+      "name": "Echo PBT Keycaps(Shine-though) 104 - US",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/k230-fusion-steam/",
-      "name": "K230 Fusion Steam",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/gateron-smoothie/",
-      "name": "Gateron - Smoothie Switch",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/venus-black/",
-      "name": "Venus Black",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/cavalry-87-black/",
-      "name": "Cavalry 87 Black",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/kailh-deep-sea-silent-pro-box-brown/",
-      "name": "Kailh deep sea silent pro box Brown",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/kailh-turbo-silent-brown-switch/",
-      "name": "Kailh Turbo - Silent Brown Switch",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/k610w-corona-echo/",
-      "name": "K610w Corona Echo",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/space-gray-pbt-keycaps-104-kr/",
-      "name": "Space Gray PBT Keycaps 104 - KR",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/kailh-turbo-red-switch/",
-      "name": "Kailh Turbo - Red Switch",
+      "url": "https://www.durgod.com/product/space-gray-pbt-keycaps-104-us/",
+      "name": "Space Gray PBT Keycaps 104 - US",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2367,62 +2353,62 @@
     },
     {
       "brand": "DURGOD",
-      "url": "https://www.durgod.com/product/kailh-deep-sea-silent-pro-box-red/",
-      "name": "Kailh deep sea silent pro box Red",
+      "url": "https://www.durgod.com/product/kailh-turbo-silent-red/",
+      "name": "Kailh Turbo - Silent Red",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "DURGOD",
+      "url": "https://www.durgod.com/product/s230-dracula/",
+      "name": "S230 Dracula",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "DURGOD",
+      "url": "https://www.durgod.com/product/kailh-turbo-silent-brown-switch/",
+      "name": "Kailh Turbo - Silent Brown Switch",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "DURGOD",
+      "url": "https://www.durgod.com/product/hi-click-dark-blue/",
+      "name": "Hi Click Dark Blue",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "DURGOD",
+      "url": "https://www.durgod.com/product/k230-fusion-steam/",
+      "name": "K230 Fusion Steam",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "DURGOD",
+      "url": "https://www.durgod.com/product/space-gray-pbt-keycaps-104-kr/",
+      "name": "Space Gray PBT Keycaps 104 - KR",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "DURGOD",
+      "url": "https://www.durgod.com/product/cavalry-87-black/",
+      "name": "Cavalry 87 Black",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "DURGOD",
+      "url": "https://www.durgod.com/product/echo-pbt-keycaps-104-kr/",
+      "name": "Echo PBT Keycaps 104 - KR",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "DURGOD",
+      "url": "https://www.durgod.com/product/gk90-black/",
+      "name": "GK90 Black",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-565.html",
-      "name": "çå£°æºè½¦è½½é¦è°",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-668.html",
-      "name": "X3 Plus",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-781.html",
-      "name": "X3 Pro",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-319.html",
-      "name": "å®é©¬å®å¶æ¬å£°å¨BMW-V3",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-595.html",
-      "name": "IU22",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-951.html",
-      "name": "H1000 å å¹´",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-819.html",
-      "name": "Halo Nano",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-881.html",
-      "name": "S201MKII",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-842.html",
-      "name": "Atom Lace",
+      "url": "https://www.edifier.com/cn/product/product-582.html",
+      "name": "IU32",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2433,38 +2419,92 @@
     },
     {
       "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-455.html",
-      "name": "å«å GL8å¥è£ UGL 653/652ç³»å",
+      "url": "https://www.edifier.com/cn/product/product-936.html",
+      "name": "X2 ANC",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "EDIFIER",
-      "url": "https://www.edifier.com/cn/product/product-467.html",
-      "name": "VF651A",
+      "url": "https://www.edifier.com/cn/product/product-926.html",
+      "name": "GX05å¤§å¸ç",
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "EKSA",
-      "url": "https://www.eksa.net/products/price-adjustment-1",
-      "name": "Shipping Fee",
+      "brand": "EDIFIER",
+      "url": "https://www.edifier.com/cn/product/product-938.html",
+      "name": "K200",
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "EKSA",
-      "url": "https://www.eksa.net/products/price-adjustment",
-      "name": "Price Adjustment",
+      "brand": "EDIFIER",
+      "url": "https://www.edifier.com/cn/product/product-595.html",
+      "name": "IU22",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "EDIFIER",
+      "url": "https://www.edifier.com/cn/product/product-496.html",
+      "name": "K3",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "EDIFIER",
+      "url": "https://www.edifier.com/cn/product/product-758.html",
+      "name": "MT2 Free",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "EDIFIER",
+      "url": "https://www.edifier.com/cn/product/product-537.html",
+      "name": "DS612",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "EDIFIER",
+      "url": "https://www.edifier.com/cn/product/product-865.html",
+      "name": "Comfo SE",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "EDIFIER",
+      "url": "https://www.edifier.com/cn/product/product-569.html",
+      "name": "G1500 MAX",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "EDIFIER",
+      "url": "https://www.edifier.com/cn/product/product-781.html",
+      "name": "X3 Pro",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Haylou",
-      "url": "https://haylou.com/be/products/haylou-purfree-bc01",
-      "name": "Haylou PurFree BC01",
+      "url": "https://haylou.com/products/haylou-mori-pro",
+      "name": "HAYLOU Mori Pro",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Haylou",
-      "url": "https://haylou.com/products/haylou-s40",
-      "name": "HAYLOU S40",
+      "url": "https://haylou.com/be/products/haylou-solar-ultra",
+      "name": "HAYLOU Solar Ultra",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Haylou",
+      "url": "https://haylou.com/be/products/burgundy-watch-strap",
+      "name": "Burgundy Watch Strap",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Haylou",
+      "url": "https://haylou.com/be/products/haylou-solar-lite-2",
+      "name": "HAYLOU Solar Lite 2",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Haylou",
+      "url": "https://haylou.com/products/haylou-solar-pro-sport-smart-watch",
+      "name": "HAYLOU Solar Pro",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2475,56 +2515,38 @@
     },
     {
       "brand": "Haylou",
-      "url": "https://haylou.com/products/haylou-iron-neo",
-      "name": "HAYLOU IRON Neo",
+      "url": "https://haylou.com/be/products/haylou-purfree-bc01",
+      "name": "Haylou PurFree BC01",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Haylou",
-      "url": "https://haylou.com/products/haylou-solar-neo-2",
-      "name": "HAYLOU Solar Neo 2",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Haylou",
-      "url": "https://haylou.com/be/products/haylou-iron-neo",
-      "name": "HAYLOU IRON Neo",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Haylou",
-      "url": "https://haylou.com/be/products/haylou-s35-anc",
+      "url": "https://haylou.com/products/haylou-s35-anc",
       "name": "HAYLOU S35 ANC",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Haylou",
-      "url": "https://haylou.com/be/products/haylou-watch-4s",
-      "name": "HAYLOU Watch 4S",
+      "url": "https://haylou.com/products/haylou-velo",
+      "name": "HAYLOU Velo",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Haylou",
-      "url": "https://haylou.com/be/products/haylou-watch-3",
-      "name": "HAYLOU Watch 3",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Haylou",
-      "url": "https://haylou.com/products/burgundy-watch-strap",
-      "name": "Burgundy Watch Strap",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Haylou",
-      "url": "https://haylou.com/products/haylou-watch-3",
-      "name": "HAYLOU Watch 3",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Haylou",
-      "url": "https://haylou.com/be/products/haylou-flowbuds-n55",
+      "url": "https://haylou.com/products/haylou-flowbuds-n55",
       "name": "HAYLOU Flowbuds N55",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Haylou",
+      "url": "https://haylou.com/products/haylou-watch-4",
+      "name": "HAYLOU Watch 4",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "HIFIMAN",
+      "url": "https://hifiman.com/products/tws450",
+      "name": "TWS450",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2535,32 +2557,14 @@
     },
     {
       "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/he1000se",
-      "name": "HE1000se",
+      "url": "https://hifiman.com/products/shangri-la-jr",
+      "name": "SHANGRI-LA jr",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/he1000-stealth",
-      "name": "HE1000 Stealth",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/re2000",
-      "name": "RE2000",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/svanar-wireless-jr",
-      "name": "SVANAR Wireless Jr",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/shangri-la",
-      "name": "SHANGRI-LA",
+      "url": "https://hifiman.com/products/ef500",
+      "name": "EF500",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2571,32 +2575,38 @@
     },
     {
       "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/ananda",
-      "name": "ANANDA",
+      "url": "https://hifiman.com/products/svanar",
+      "name": "SVANAR",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/edition-xs-new-headband",
-      "name": "Edition XS (New Headband)",
+      "url": "https://hifiman.com/products/he1000se",
+      "name": "HE1000se",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/svanar-wireless-2",
-      "name": "SVANAR Wireless 2",
+      "url": "https://hifiman.com/products/he-r10d",
+      "name": "HE-R10D",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/deva-pro",
-      "name": "DEVA Pro",
+      "url": "https://hifiman.com/products/re2000",
+      "name": "RE2000",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HIFIMAN",
-      "url": "https://hifiman.com/products/ef400",
-      "name": "EF400",
+      "url": "https://hifiman.com/products/audivina-le",
+      "name": "AUDIVINA LE",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "HIFIMAN",
+      "url": "https://hifiman.com/products/audivina",
+      "name": "AUDIVINA",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2607,44 +2617,8 @@
     },
     {
       "brand": "iKF",
-      "url": "https://ikfaudio.com/products/earmuffs-for-ikf-king-ikf-king-pro-headphones-original-easy-replacement",
-      "name": "Earmuffs For iKF King/iKF King Pro Headphones Original Easy Replacement",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "iKF",
-      "url": "https://ikfaudio.com/products/ikf-y3-%E6%9C%89%E7%B7%9A%E3%83%98%E3%83%83%E3%83%89%E3%83%9B%E3%83%B3-%E3%83%AC%E3%83%88%E3%83%AD%E3%83%87%E3%82%B6%E3%82%A4%E3%83%B3-3-5mm%E3%83%9D%E3%83%BC%E3%83%88-%E4%BA%A4%E6%8F%9B%E5%8F%AF%E8%83%BD%E3%81%AA%E3%82%A4%E3%83%A4%E3%83%BC%E3%83%91%E3%83%83%E3%83%89",
-      "name": "iKF Y3 有線ヘッドホン｜レトロデザイン、3.5mmポート、交換可能なイヤーパッド",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "iKF",
-      "url": "https://ikfaudio.com/products/ikf-rona-retro-wireless-wired-headphones%E4%B8%A8-active-noise-cancelling-for-small-heads-teens",
-      "name": "iKF Rona Retro Wireless/Wired Headphones,Active Noise Cancelling, for Small Heads & Teens",
-      "reason": "missing_product_structured_data"
-    },
-    {
-      "brand": "IQUNIX",
-      "url": "https://iqunix.com/products/iqunix-keycaps-set",
-      "name": "IQUNIX PBT Keycaps Set",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "IQUNIX",
-      "url": "https://iqunix.com/products/itx-case-zx-1",
-      "name": "IQUNIX ZX-1 Aluminum Mini-ITX Case",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "IQUNIX",
-      "url": "https://iqunix.com/products/iqunix-ev63-ghost-in-the-shell-edition",
-      "name": "IQUNIX EV63 Ghost in the Shell Edition",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "IQUNIX",
-      "url": "https://iqunix.com/products/iqunix-super-zonex-75",
-      "name": "IQUNIX ZONEX 75",
+      "url": "https://ikfaudio.com/products/original-earmuffs-for-ikf-v11-max-headphones-easy-replacement-earpads",
+      "name": "Original Earmuffs For iKF V11 Max Headphones Easy Replacement Earpads",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2655,8 +2629,26 @@
     },
     {
       "brand": "IQUNIX",
-      "url": "https://iqunix.com/products/ardbeg-65",
-      "name": "IQUNIX Ardbeg 65",
+      "url": "https://iqunix.com/products/gateron-magnetic-jade-pro-switches",
+      "name": "IQUNIX Gateron Magnetic Jade Pro Switches",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "IQUNIX",
+      "url": "https://iqunix.com/products/iqunix-ez60-ez63-he",
+      "name": "IQUNIX EZ60/EZ63 HE",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "IQUNIX",
+      "url": "https://iqunix.com/products/iqunix-ez60-ez63-he",
+      "name": "IQUNIX EZ60/EZ63 HE",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "IQUNIX",
+      "url": "https://iqunix.com/products/itx-case-zx-1",
+      "name": "IQUNIX ZX-1 Aluminum Mini-ITX Case",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2672,57 +2664,21 @@
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/k75v2/",
-      "name": "K75 V2",
+      "brand": "IQUNIX",
+      "url": "https://iqunix.com/products/iqunix-super-tilly60",
+      "name": "IQUNIX TILLY 60",
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/m1/",
-      "name": "M1 游隼",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/z75/",
-      "name": "Z75",
+      "brand": "IQUNIX",
+      "url": "https://iqunix.com/products/iqunix-mq80-desk-mat",
+      "name": "IQUNIX MQ80 Astral White Desk Mat",
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/k98v2/",
-      "name": "K98 V2",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/gt68se/",
-      "name": "GT68HE",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/i98/",
-      "name": "i98",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/gt75se/",
-      "name": "GT75HE",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/z87/",
-      "name": "Z87",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/k20/",
-      "name": "k20",
+      "brand": "IQUNIX",
+      "url": "https://iqunix.com/products/iqunix-ev63-ghost-in-the-shell-edition",
+      "name": "IQUNIX EV63 Ghost in the Shell Edition",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2733,14 +2689,92 @@
     },
     {
       "brand": "KZZI",
-      "url": "https://www.kzzi.com/product/ares75se/",
-      "name": "Ares75SE",
+      "url": "https://www.kzzi.com/product/z75/",
+      "name": "Z75",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "KZZI",
       "url": "https://www.kzzi.com/product/g89/",
       "name": "G89",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/k75v2/",
+      "name": "K75 V2",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/k98v2/",
+      "name": "K98 V2",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/i20/",
+      "name": "i20",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/k20/",
+      "name": "k20",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/m1/",
+      "name": "M1 游隼",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/z87/",
+      "name": "Z87",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/ares75se/",
+      "name": "Ares75SE",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/Z1miniPRO/",
+      "name": "Z1miniPRO",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "KZZI",
+      "url": "https://www.kzzi.com/product/i98/",
+      "name": "i98",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "LAMZU",
+      "url": "https://lamzu.com/products/lamzu-paro",
+      "name": "LAMZU PARO",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "LAMZU",
+      "url": "https://lamzu.com/",
+      "name": "LAMZU",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "LAMZU",
+      "url": "https://lamzu.com/products/lamzu-orcus",
+      "name": "LAMZU ORCUS",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "LAMZU",
+      "url": "https://lamzu.com/products/price-difference-reimbursement",
+      "name": "LAMZU Price Difference Reimbursement",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2751,163 +2785,79 @@
     },
     {
       "brand": "LAMZU",
-      "url": "https://lamzu.com/zh/products/lamzu-x-aimlabs-maya-x",
-      "name": "LAMZU X AIMLABS MAYA X",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "LAMZU",
-      "url": "https://lamzu.com/products/lamzu-maya-x",
+      "url": "https://lamzu.com/zh/products/lamzu-maya-x",
       "name": "LAMZU MAYA X",
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "LAMZU",
-      "url": "https://lamzu.com/products/lamzu-atlantis-mini-champion-edition-8k-compatible",
-      "name": "LAMZU ATLANTIS MINI [Champion Edition]",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "LAMZU",
-      "url": "https://lamzu.com/products/lamzu-type-c-8k-cable",
-      "name": "LAMZU Type-C Universal 8K Cable",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "LAMZU",
-      "url": "https://lamzu.com/zh/products/lamzu-maya-x-8k-dongle",
-      "name": "LAMZU MAYA X 8K Dongle",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "LAMZU",
-      "url": "https://lamzu.com/zh/products/lamzu-maya-champion-edition",
-      "name": "LAMZU MAYA [Champion Edition]",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "LAMZU",
-      "url": "https://lamzu.com/zh/products/lamzu-maya-anti-dust-sticker",
-      "name": "LAMZU MAYA Dustproof Seal",
+      "brand": "LUMINKEY",
+      "url": "https://www.luminkey.com/zh/products/extra-alu-fr4-pcb-mount-plate-for-luminkey98-supports-multiple-layout",
+      "name": "luminkey98 V 1-Extra Alu/FR4 PCB-Mount Plate for LUMINKEY98 (Supports Multiple Layout)",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "LUMINKEY",
-      "url": "https://www.luminkey.com/zh/products/extra-badge-for-luminkey65",
-      "name": "PVD Badge",
+      "url": "https://www.luminkey.com/products/luminkey-lx-extras",
+      "name": "Luminkey LX Extras-In Stock",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "LUMINKEY",
-      "url": "https://www.luminkey.com/zh/products/extra-alu-fr4-pcb-mount-plate-for-luminkey75v2-supports-multiple-layout",
-      "name": "Extra Alu/FR4 PCB-Mount Plate for LUMINKEY75V2 (Supports Multiple Layout)",
+      "url": "https://www.luminkey.com/products/christmas-aluminum-artisan-keycaps-christmas-tree-santa-snowman",
+      "name": "Christmas Aluminum Keycaps",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "LUMINKEY",
-      "url": "https://www.luminkey.com/zh/products/magger60-he-pcb",
-      "name": "Magger60 60% HE / Only PCB",
+      "url": "https://www.luminkey.com/zh/products/extra-badge-for-luminkey65-1",
+      "name": "Battery Cover",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "LUMINKEY",
-      "url": "https://www.luminkey.com/products/luminkey-desk-mat",
-      "name": "LUMINKEY Desk Mat - Meow Graffiti",
+      "url": "https://www.luminkey.com/products/extra-badge-for-luminkey65-1",
+      "name": "Battery Cover",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "LUMINKEY",
-      "url": "https://www.luminkey.com/zh/products/add-on-keycaps-for-luminkey65he-ultra-magnetic-pcb-kit",
-      "name": "Hall Effect PCB Upgrade Kit",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "LUMINKEY",
-      "url": "https://www.luminkey.com/products/luminkey80-mkii-plate",
-      "name": "Luminkey80 MKII Plate",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "LUMINKEY",
-      "url": "https://www.luminkey.com/zh/products/luminkey80-mkii-plate",
-      "name": "Luminkey80 MKII Plate",
+      "url": "https://www.luminkey.com/zh/products/double-shot-pbt-keycap-set-iso-support",
+      "name": "PBT Keycap Set (ISO Support)",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MCHOSE",
-      "url": "https://www.mchose.store/products/mchose-silver-butterfly-keycap",
-      "name": "MCHOSE Silver Butterfly Love Keycap Set",
+      "url": "https://www.mchose.store/products/mchose-baseball-cap",
+      "name": "MCHOSE Baseball Cap",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MCHOSE",
-      "url": "https://www.mchose.store/products/mchose-x-unbox-therapy-ergonomic-wrist-rest",
-      "name": "MCHOSE x Unbox Therapy Wrist Rest",
+      "url": "https://www.mchose.store/products/mchose-gt75-pre-launch",
+      "name": "Silver / Jiyue Mount Tai Magnetic Switch MCHOSE GT 75 $2 Deposit — Lock in VIP Price",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MCHOSE",
-      "url": "https://www.mchose.store/products/mchose-68-key-white-orange-blue-keycap-set",
-      "name": "MCHOSE 68-Key White Orange & Blue Keycap Set",
+      "url": "https://www.mchose.store/products/mchose-keycap-storage-box",
+      "name": "MCHOSE Keycap Storage Box",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MCHOSE",
-      "url": "https://www.mchose.store/products/mchose-after-sales-replacement",
-      "name": "$5 MCHOSE After-Sales Replacement",
+      "url": "https://www.mchose.store/products/mchose-tri-color-keycaps-white-light-pink-deep-pink",
+      "name": "MCHOSE 68-Key White Light Pink & Dark Pink Keycap Set",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/old-fashioned",
+      "url": "https://moondroplab.com/cn/products/freedsp-pro",
       "name": "商品详情",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/cosmo",
-      "name": "商品详情",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/lan-ii",
-      "name": "商品详情",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/atami",
-      "name": "商品详情",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/mirage",
-      "name": "商品详情",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/aa12",
-      "name": "商品详情",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/skyland",
-      "name": "商品详情",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/miad01",
-      "name": "商品详情",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/edge",
+      "url": "https://moondroplab.com/cn/products/dha15",
       "name": "商品详情",
       "reason": "unsupported_or_accessory_product"
     },
@@ -2919,20 +2869,56 @@
     },
     {
       "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/lunalight-tessence",
+      "url": "https://moondroplab.com/cn/products/aa24",
       "name": "商品详情",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MOONDROP",
-      "url": "https://moondroplab.com/cn/products/solis-ii",
+      "url": "https://moondroplab.com/cn/products/discdream2-ultra",
       "name": "商品详情",
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "QCY",
-      "url": "https://www.qcy.com/products/qcy-45w-charger-pb20a",
-      "name": "Black QCY 45W Charger PB20A",
+      "brand": "MOONDROP",
+      "url": "https://moondroplab.com/cn/products/edge",
+      "name": "商品详情",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "MOONDROP",
+      "url": "https://moondroplab.com/cn/products/nice-buds",
+      "name": "商品详情",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "MOONDROP",
+      "url": "https://moondroplab.com/cn/products/edge2",
+      "name": "商品详情",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "MOONDROP",
+      "url": "https://moondroplab.com/cn/products/ucts",
+      "name": "商品详情",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "MOONDROP",
+      "url": "https://moondroplab.com/cn/products/lan-ii",
+      "name": "商品详情",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "MOONDROP",
+      "url": "https://moondroplab.com/cn/products/golden-ages-2",
+      "name": "商品详情",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "MOONDROP",
+      "url": "https://moondroplab.com/cn/products/skyland",
+      "name": "商品详情",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2943,8 +2929,8 @@
     },
     {
       "brand": "QCY",
-      "url": "https://www.qcy.com/products/qcy-watch-gt",
-      "name": "QCY Watch GT",
+      "url": "https://www.qcy.com/products/qcy-crossky-c30",
+      "name": "White QCY Crossky C30",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -2955,33 +2941,69 @@
     },
     {
       "brand": "QCY",
-      "url": "https://www.qcy.com/products/qcy-h3s",
-      "name": "Black QCY H3S",
+      "url": "https://www.qcy.com/products/qcy-melobuds-n20",
+      "name": "Black QCY MeloBuds N20",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "QCY",
-      "url": "https://www.qcy.com/products/heroad-h8gm-tri-edition",
-      "name": "Black-red Heroad VT200 Tri-Mode Edition",
+      "url": "https://www.qcy.com/products/qcy-h3s-qcy-melobuds-n65",
+      "name": "QCY H3S + QCY MeloBuds N65",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "QCY",
-      "url": "https://www.qcy.com/products/qcy-t13-pro",
-      "name": "Black QCY T13 Pro",
+      "url": "https://www.qcy.com/products/qcy-watch-gt",
+      "name": "QCY Watch GT",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "QCY",
-      "url": "https://www.qcy.com/products/qcy-crossky-c50",
-      "name": "Black QCY Crossky C50",
+      "url": "https://www.qcy.com/products/melobuds-n65",
+      "name": "Black QCY MeloBuds N65",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "QCY",
-      "url": "https://www.qcy.com/products/qcy-h3-pro",
-      "name": "Black QCY H3 Pro",
+      "url": "https://www.qcy.com/products/melobuds-a30",
+      "name": "Black QCY MeloBuds A30",
       "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "QCY",
+      "url": "https://www.qcy.com/products/qcy-melobuds-n70",
+      "name": "Black QCY MeloBuds N70",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "QCY",
+      "url": "https://www.qcy.com/products/qcy-45w-charger-pb20a",
+      "name": "Black QCY 45W Charger PB20A",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Rapoo",
+      "url": "https://www.rapoo.cn/zh-CN/product/us1r76nukd337vdw3690jsup",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "Rapoo",
+      "url": "https://www.rapoo.cn/zh-CN/product/yu3hlypp5oj96ki0ids69dr1",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "Rapoo",
+      "url": "https://www.rapoo.cn/zh-CN/product/qab31jqiz98rbz7mdc24j17v",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "Rapoo",
+      "url": "https://www.rapoo.cn/zh-CN/product/go2p748thcqtyslqttjrlmp5",
+      "name": null,
+      "reason": "missing_product_name"
     },
     {
       "brand": "Rapoo",
@@ -2996,63 +3018,9 @@
       "reason": "missing_product_name"
     },
     {
-      "brand": "Rapoo",
-      "url": "https://www.rapoo.cn/zh-CN/product/go2p748thcqtyslqttjrlmp5",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "Rapoo",
-      "url": "https://www.rapoo.cn/zh-CN/product/yu3hlypp5oj96ki0ids69dr1",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "Rapoo",
-      "url": "https://www.rapoo.cn/zh-CN/product/us1r76nukd337vdw3690jsup",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "Rapoo",
-      "url": "https://www.rapoo.cn/zh-CN/product/qab31jqiz98rbz7mdc24j17v",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
       "brand": "SoundPEATS",
-      "url": "https://soundpeats.com/products/q3-pro",
-      "name": "Q3 Pro",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "SoundPEATS",
-      "url": "https://soundpeats.com/products/c30-purple-ref-amazon-us",
-      "name": "C30 Purple",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "SoundPEATS",
-      "url": "https://soundpeats.com/en-ca/products/soundpeats-h3",
+      "url": "https://soundpeats.com/en-mx/products/soundpeats-h3",
       "name": "H3",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "SoundPEATS",
-      "url": "https://soundpeats.com/products/worry-free-purchase",
-      "name": "Worry-Free Purchase",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "SoundPEATS",
-      "url": "https://soundpeats.com/en-mx/products/worry-free-purchase",
-      "name": "Worry-Free Purchase",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "SoundPEATS",
-      "url": "https://soundpeats.com/en-mx/products/clip1-beige",
-      "name": "Clip1 Beige",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3062,56 +3030,26 @@
       "reason": "unsupported_or_accessory_product"
     },
     {
+      "brand": "SoundPEATS",
+      "url": "https://soundpeats.com/products/clip1-titanium-black",
+      "name": "Clip1 Titanium Black",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "VXE",
+      "url": "https://www.atkgear.com.cn/mouse/mad-r",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "VXE",
+      "url": "https://www.atkgear.com.cn/keyboard/atk-Hex80",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
       "brand": "VXE",
       "url": "https://www.atkgear.com.cn/accessories/atk-nana",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/accessories/atk-99g",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/accessories/r1-4k-receiver",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/accessories/nano-1k-receiver",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/accessories/atk-shouhanbao",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/accessories/atk-meng",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/mouse/x1",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/accessories/leviatan-mousepad",
-      "name": null,
-      "reason": "missing_product_name"
-    },
-    {
-      "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/accessories/atk-jianmao",
       "name": null,
       "reason": "missing_product_name"
     },
@@ -3123,32 +3061,68 @@
     },
     {
       "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/keyboard/rs7",
+      "url": "https://www.atkgear.com.cn/keyboard/atk68-rx",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "VXE",
-      "url": "https://www.atkgear.com.cn/mouse/x1-ultimate",
+      "url": "https://www.atkgear.com.cn/accessories/atk-54-8k-nano",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "VXE",
+      "url": "https://www.atkgear.com.cn/mouse/x1",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "VXE",
+      "url": "https://www.atkgear.com.cn/accessories/atk-shouhanbao",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "VXE",
+      "url": "https://www.atkgear.com.cn/mouse/atk-y9",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "VXE",
+      "url": "https://www.atkgear.com.cn/mouse/atk-z1",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "VXE",
+      "url": "https://www.atkgear.com.cn/mouse/leviatan-mouse",
+      "name": null,
+      "reason": "missing_product_name"
+    },
+    {
+      "brand": "VXE",
+      "url": "https://www.atkgear.com.cn/accessories/atk-99g",
       "name": null,
       "reason": "missing_product_name"
     },
     {
       "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-mini60-he-pro",
-      "name": "AULA MINI60 HE Pro",
+      "url": "https://aulagear.com/products/aula-f108",
+      "name": "AULA F108",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-f68rx",
-      "name": "AULA F68RX",
+      "url": "https://aulagear.com/products/aula-hero68-he",
+      "name": "AULA HERO 68 HE",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-f75-wired-version",
-      "name": "AULA F75 Wired Version",
+      "url": "https://aulagear.com/products/aula-win60he-max",
+      "name": "AULA WIN60 HE Series",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3159,20 +3133,14 @@
     },
     {
       "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-f108",
-      "name": "AULA F108",
+      "url": "https://aulagear.com/products/aula-mini60-he-pro",
+      "name": "AULA MINI60 HE Pro",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-f99-copy",
-      "name": "AULA F99 PRO",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-mini60-he",
-      "name": "AULA MINI60 HE",
+      "url": "https://aulagear.com/products/aula-f99",
+      "name": "AULA F99",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3183,57 +3151,57 @@
     },
     {
       "brand": "Aula Gear",
+      "url": "https://aulagear.com/products/aula-f75-wired-version",
+      "name": "AULA F75 Wired Version",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Aula Gear",
+      "url": "https://aulagear.com/products/aula-s102-pro",
+      "name": "AULA S102 PRO",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Aula Gear",
       "url": "https://aulagear.com/products/aula-s102",
       "name": "AULA S102",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-f108-pro",
-      "name": "AULA F108 PRO",
+      "url": "https://aulagear.com/products/aula-hero84-he",
+      "name": "AULA HERO84 HE",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Aula Gear",
-      "url": "https://aulagear.com/products/aula-win60he-max",
-      "name": "AULA WIN60 HE Series",
+      "url": "https://aulagear.com/products/aula-f68rx",
+      "name": "AULA F68RX",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "AULA Official Store",
+      "url": "https://www.aulagaming.com/products/worry-free-purchase",
+      "name": "Worry-Free Purchase",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Contour Design",
-      "url": "https://www.contourdesign.com/product/contour-usb-a-to-usb-c-adapter-black",
-      "name": "Contour USB-A to USB-C adapter Black",
+      "url": "https://www.contourdesign.com/product/shuttle-express-tormach",
+      "name": "Shuttle Express - Tormach",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Contour Design",
-      "url": "https://www.contourdesign.com/product/roller-tube-for-rm-red-blk",
-      "name": "Roller Tube for RM Red (BLK)",
+      "url": "https://www.contourdesign.com/product/contour-shuttle-pro-v2",
+      "name": "Contour Shuttle PRO v2",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Contour Design",
-      "url": "https://www.contourdesign.com/product/contour-usb-c-charging-cable",
-      "name": "USB-C Charging Cable",
+      "url": "https://www.contourdesign.com/product/contour-shuttle-pro-v2-1",
+      "name": "Contour Shuttle PRO v2",
       "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Contour Design",
-      "url": "https://www.contourdesign.com/product/ergo-mat-us",
-      "name": "Ergo mat US",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011370-na/virtuoso-pro-open-back-streaming-gaming-headset-carbon-ca-9011370-na",
-      "name": "VIRTUOSO PRO Open Back Streaming/Gaming Headset - Carbon",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011386-na/hs35-surround-v2-multiplatform-gaming-headset-ca-9011386-na",
-      "name": "HS35 SURROUND v2 Multiplatform Gaming Headset",
-      "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Corsair",
@@ -3243,44 +3211,32 @@
     },
     {
       "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/c/gaming-headsets/wireless-headsets",
-      "name": "Wireless Gaming Headsets",
+      "url": "https://www.corsair.com/us/en/c/gaming-headsets/wired-headsets",
+      "name": "Wired Gaming Headsets",
       "reason": "accessory_or_non_product_name"
     },
     {
       "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011237-na/hs80-rgb-usb-wired-gaming-headset-carbon-ca-9011237-na",
-      "name": "HS80 RGB USB Wired Gaming Headset — Carbon",
+      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011389-ww/hs55-surround-v2-wired-gaming-headset-carbon-ca-9011389-ww",
+      "name": "HS55 SURROUND V2 Wired Gaming Headset - Carbon",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011188-na/virtuoso-rgb-wireless-xt-high-fidelity-gaming-headset-slate-ca-9011188-na",
-      "name": "VIRTUOSO RGB WIRELESS XT High-Fidelity Gaming Headset — Slate",
+      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-901123f-ww/hs80-wireless-premium-gaming-headset-cyberpunk-2077-arasaka-white-edition-ca-901123f-ww",
+      "name": "HS80 WIRELESS Premium Gaming Headset - Cyberpunk 2077: Arasaka White Edition",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011387-ww/hs80-max-premium-wireless-gaming-headset-for-xbox-with-spatial-audio-ca-9011387-ww",
-      "name": "HS80 MAX Premium Wireless Gaming Headset for Xbox with Spatial Audio",
+      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-901123g-ww/hs80-wireless-premium-gaming-headset-cyberpunk-edgerunners-2-edition-ca-901123g-ww",
+      "name": "HS80 WIRELESS Premium Gaming Headset - Cyberpunk: Edgerunners 2 Edition",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011374-ww/virtuoso-max-wireless-for-xbox-gaming-headset-carbon-ca-9011374-ww",
-      "name": "VIRTUOSO MAX WIRELESS for XBOX Gaming Headset, Carbon",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011379-ww/void-v2-wireless-gaming-headset-carbon-ca-9011379-ww",
-      "name": "VOID v2 WIRELESS Gaming Headset - Carbon",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011236-nuk/nuka-cola-hs80-rgb-wireless-ca-9011236-nuk",
-      "name": "Nuka-Cola™ HS80 RGB WIRELESS",
+      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011388-ww/void-v2-max-wireless-gaming-headset-carbon-ca-9011388-ww",
+      "name": "VOID v2 MAX WIRELESS Gaming Headset - Carbon",
       "reason": "not_a_specific_product_page"
     },
     {
@@ -3291,32 +3247,50 @@
     },
     {
       "brand": "Corsair",
-      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011414-ww/hs80-v2-max-wireless-gaming-headset-ca-9011414-ww",
-      "name": "HS80 v2 MAX Wireless Gaming Headset, Steel Gray",
+      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011236-nuk/nuka-cola-hs80-rgb-wireless-ca-9011236-nuk",
+      "name": "Nuka-Cola™ HS80 RGB WIRELESS",
       "reason": "not_a_specific_product_page"
     },
     {
+      "brand": "Corsair",
+      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011381-ww/void-v2-max-wireless-gaming-headset-for-xbox-carbon-ca-9011381-ww",
+      "name": "VOID v2 MAX WIRELESS Gaming Headset for Xbox - Carbon",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "Corsair",
+      "url": "https://www.corsair.com/us/en/p/gaming-headsets/ca-9011386-na/hs35-surround-v2-multiplatform-gaming-headset-ca-9011386-na",
+      "name": "HS35 SURROUND v2 Multiplatform Gaming Headset",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "Corsair",
+      "url": "https://www.corsair.com/us/en/c/gaming-headsets/xbox-gaming-headsets",
+      "name": "Xbox Gaming Headsets",
+      "reason": "accessory_or_non_product_name"
+    },
+    {
+      "brand": "Corsair",
+      "url": "https://www.corsair.com/us/en/c/gaming-headsets/rgb-headsets",
+      "name": "iCUE RGB Gaming Headsets",
+      "reason": "missing_product_structured_data"
+    },
+    {
       "brand": "Dygma",
-      "url": "https://dygma.com/products/dygma-defy-silver-black-3",
-      "name": "Dygma Defy Silver & Black",
+      "url": "https://dygma.com/products/dygma-defy-black-white-5",
+      "name": "Dygma Defy Black & White",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Dygma",
-      "url": "https://dygma.com/products/articulated-arms",
-      "name": "Articulated Arms",
+      "url": "https://dygma.com/products/dygma-defy-black-white-6",
+      "name": "Dygma Defy Black & White",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Dygma",
-      "url": "https://dygma.com/products/dygma-defy-black-black-44",
-      "name": "Dygma Defy Black & Black",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Dygma",
-      "url": "https://dygma.com/products/dygma-raise-2-black-black-11",
-      "name": "Dygma Raise 2 Black & Black",
+      "url": "https://dygma.com/products/palm-pads",
+      "name": "Palm Pads",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3327,62 +3301,56 @@
     },
     {
       "brand": "Dygma",
-      "url": "https://dygma.com/products/dygma-raise-2-silver-white-10",
-      "name": "Dygma Raise 2 Silver & White",
+      "url": "https://dygma.com/products/dygma-defy-santa-limited-edition",
+      "name": "Dygma Defy Santa Limited Edition",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Dygma",
-      "url": "https://dygma.com/products/foldable-laptop-stand",
-      "name": "Foldable Laptop Stand",
+      "url": "https://dygma.com/products/articulated-arms",
+      "name": "Articulated Arms",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Dygma",
-      "url": "https://dygma.com/products/dygma-defy-silver-white-35",
-      "name": "Dygma Defy Silver & White",
+      "url": "https://dygma.com/products/heavy-duty-desk-c-clamp",
+      "name": "Heavy Duty Desk C-Clamps",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Dygma",
-      "url": "https://dygma.com/products/articulated-arms-and-adaptor-puck-bundle",
-      "name": "Articulated Arms Bundle",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Dygma",
-      "url": "https://dygma.com/products/dygma-defy-silver-black-11",
-      "name": "Dygma Defy Silver & Black",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Dygma",
-      "url": "https://dygma.com/products/dygma-defy-black-black-41",
+      "url": "https://dygma.com/products/dygma-defy-black-black-26",
       "name": "Dygma Defy Black & Black",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Dygma",
-      "url": "https://dygma.com/products/dygma-defy-silver-white-18",
-      "name": "Dygma Defy - Silver & White",
+      "url": "https://dygma.com/products/dygma-raise-2-silver-white-3",
+      "name": "Dygma Raise 2 Silver & White",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Dygma",
+      "url": "https://dygma.com/products/dygma-defy-black-black-5",
+      "name": "Dygma Defy Black & Black",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Dygma",
+      "url": "https://dygma.com/products/dygma-defy-black-black-46",
+      "name": "Dygma Defy Black & Black",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "EWEADN",
-      "url": "https://www.eweadn.com/products/eweadn-nk20-mechanical-macropad",
-      "name": "EWEADN NK20 Mechanical Macropad",
+      "url": "https://www.eweadn.com/products/eweadn-keycaps-special-edition-side-engraved-series",
+      "name": "EWEADN Keycaps – Special Edition Side-Engraved Series",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "EWEADN",
-      "url": "https://www.eweadn.com/products/eweadn-fishnet-aviator-cable",
-      "name": "EWEADN Fishnet Coiled Cable with Metal Connector",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "EWEADN",
-      "url": "https://www.eweadn.com/products/deep68-s9-built-for-competitive-gamers-1",
-      "name": "Deep68 & S9+ - Built for Competitive Gamers",
+      "url": "https://www.eweadn.com/products/eweadn-kyecaps-frontier-worker-series",
+      "name": "EWEADN Keycaps – Frontier Worker Series",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3392,15 +3360,9 @@
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "EWEADN",
-      "url": "https://www.eweadn.com/products/eweadn-keycaps-mantou-series",
-      "name": "EWEADN Keycaps – Mantou Series",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
       "brand": "G-Wolves",
-      "url": "https://shop.g-wolves.com/products/white-to-pink",
-      "name": "white to pink",
+      "url": "https://shop.g-wolves.com/products/usb-type-c-cable-for-for-4k-8k-receiver2-pcs-color-random-%E7%9A%84%E5%89%AF%E6%9C%AC",
+      "name": "G-Wolves USB-C Cable for 4K/8K Receiver (2 pcs)",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3411,62 +3373,122 @@
     },
     {
       "brand": "G-Wolves",
-      "url": "https://shop.g-wolves.com/products/pay-more-10-dollors",
-      "name": "pay more dollors",
+      "url": "https://shop.g-wolves.com/products/g-wolves-backpack",
+      "name": "G-Wolves Ultra Light Backpack 22×32×10cm",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "G-Wolves",
+      "url": "https://shop.g-wolves.com/products/g-wolves-lightweight-clay",
+      "name": "G-Wolves Lightweight Clay (4 pieces)",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Glorious",
-      "url": "https://www.gloriousgaming.com/en-de/products/lynx-he-switches",
-      "name": "Lynx HE Switches",
+      "url": "https://www.gloriousgaming.com/en-de/products/gpbt-pastel-dye-sublimated-keycaps",
+      "name": "GPBT Pastel Dye Sublimated Keycaps",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Glorious",
-      "url": "https://www.gloriousgaming.com/products/gmmk-3-switch-plates",
-      "name": "GMMK 3 Switch Plates",
+      "url": "https://www.gloriousgaming.com/products/glorious-mouse-charging-cable-usb-c-ascended",
+      "name": "USB-C Ascended Charging Cable for Wireless Mice",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Glorious",
-      "url": "https://www.gloriousgaming.com/products/gmmk-3-75-north-facing-wireless-mx-ansi",
-      "name": "GMMK 3 75% North-Facing Wireless MX ANSI",
+      "url": "https://www.gloriousgaming.com/en-de/products/gpbt-classic-black-basics-keycaps",
+      "name": "GPBT Classic Black Basics Keycaps",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Glorious",
-      "url": "https://www.gloriousgaming.com/en-fr/products/gmmk-pro-usb-c-pcb",
-      "name": "GMMK PRO USB-C PCB",
+      "url": "https://www.gloriousgaming.com/products/keycapsules-keycaps-ocean-nordic-de",
+      "name": "Keycaps Ocean DE",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Glorious",
-      "url": "https://www.gloriousgaming.com/products/glorious-switches-fox-ultralight-mx-65-iso",
-      "name": "Glorious Switches Fox Ultralight MX 65 ISO",
+      "url": "https://www.gloriousgaming.com/products/gmmk-pro-polycarbonate-switch-plate",
+      "name": "GMMK PRO Polycarbonate Switch Plate",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Glorious",
+      "url": "https://www.gloriousgaming.com/products/mako-mx-switches",
+      "name": "Mako MX Switches",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Glorious",
+      "url": "https://www.gloriousgaming.com/products/keycaps-afterparty-us",
+      "name": "Keycaps Afterparty US",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Glorious",
+      "url": "https://www.gloriousgaming.com/en-fr/products/gmmk-pro-replacement-kit",
+      "name": "GMMK PRO Replacement Kit",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/en-ch/products/g5bt-gray",
-      "name": "G5BT - Gray",
+      "url": "https://hecategaming.com/zh-ch/products/gx05",
+      "name": "GX05 - 灰色",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/zh-ch/products/g1500bar-pink",
-      "name": "G1500BAR - 粉紅色",
+      "url": "https://hecategaming.com/zh-ch/products/gx-gray",
+      "name": "Gx - 灰色",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/zh-ch/products/gm180plus-black",
-      "name": "GM180Plus - 黑色",
+      "url": "https://hecategaming.com/products/g3mpro-transparent-blue",
+      "name": "G3M PRO - Transparent Blue",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/products/g30%E2%85%B1",
-      "name": "G30Ⅱ - Red & Black",
+      "url": "https://hecategaming.com/products/gt4",
+      "name": "GT4",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "HECATE Gaming",
+      "url": "https://hecategaming.com/en-ch/products/black-gaming-cooler-c4",
+      "name": "C4",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "HECATE Gaming",
+      "url": "https://hecategaming.com/products/g30s-gray",
+      "name": "G30S - Gray",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "HECATE Gaming",
+      "url": "https://hecategaming.com/en-ch/products/g200",
+      "name": "G200",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "HECATE Gaming",
+      "url": "https://hecategaming.com/products/g2000-black",
+      "name": "G2000 - Black",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "HECATE Gaming",
+      "url": "https://hecategaming.com/en-ch/products/g3mpro-white",
+      "name": "G3M PRO - White",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "HECATE Gaming",
+      "url": "https://hecategaming.com/en-ch/products/g5btcat",
+      "name": "G5BTCAT - Crystal Blue",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3477,302 +3499,248 @@
     },
     {
       "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/en-ch/products/g2ii-black",
-      "name": "G2II - Black",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/zh-ch/products/g2000-white",
-      "name": "G2000-白色",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/zh-ch/products/g1500max",
-      "name": "G1500MAX",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/zh-ch/products/g2000pro-pink",
-      "name": "G2000 PRO - 粉紅色",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/en-ch/products/g2bt-pink",
-      "name": "G2BT - Pink",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/zh-ch/products/g1500bar-black",
-      "name": "G1500BAR - 黑色",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "HECATE Gaming",
-      "url": "https://hecategaming.com/products/g2%E2%85%B1-white",
-      "name": "G2II - White",
+      "url": "https://hecategaming.com/products/g30%E2%85%B1-black",
+      "name": "G30Ⅱ - Black",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/omen-by-hp-27-inch-fhd-240hz-gaming-monitor-omen-27s",
-      "name": "OMEN by HP 27 inch FHD 240Hz Gaming Monitor - OMEN 27s",
+      "url": "https://hyperx.com/products/hyperx-3d-print-keycap-hl-copy",
+      "name": "HyperX 3D x HOLOSTARS English - Hakkito Keycap",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/omen-360mm-argb-liquid-cooler-black",
-      "name": "OMEN 360mm aRGB Liquid Cooler - Black",
+      "url": "https://hyperx.com/products/omen-35l-gaming-desktop-gt16-0285t",
+      "name": "OMEN 35L Gaming Desktop GT16-0285t PC, Windows 11 Home, Intel® Core™ Ultra 9, 64GB RAM, 2TB SSD, NVIDIA® GeForce RTX™ 5080, Black",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/hx3d-keycap-safari-buffalo",
-      "name": "HX3D Keycap - Safari Buffalo",
+      "url": "https://hyperx.com/products/hyperx-bundle-dual-omen-27-inch-fhd-240hz-gaming-monitors",
+      "name": "HyperX Bundle - Dual OMEN 27 Inch FHD 240Hz Gaming Monitors",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/hyperx-omen-35l-gaming-desktop-gt18-0712t",
-      "name": "HyperX OMEN 35L Gaming Desktop GT18-0712t PC, Windows 11 Home, Intel® Core™ Ultra 7, 16GB RAM, 1TB SSD, NVIDIA® GeForce RTX™ 5080, Stealth black",
+      "url": "https://hyperx.com/products/hx3d-keycap-year-of-the-dragon",
+      "name": "HX3D Keycap - Year of the Dragon",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/hyperx-omen-max-16-inch-gaming-laptop-pc-16-ah1731nr",
-      "name": "HyperX OMEN MAX 16 inch Gaming Laptop PC 16, Windows 11 Home, 16\", Intel® Core™ Ultra 7, 32GB RAM, 1TB SSD, NVIDIA® GeForce RTX™ 5080, 2.5K, Shadow black",
+      "url": "https://hyperx.com/products/hx3d-keycap-streaming-hot-keys",
+      "name": "HX3D Keycaps - Streaming Hot Keys",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/hyperx-alloy-rise-top-plate",
-      "name": "HyperX Alloy Rise Top Plates",
+      "url": "https://hyperx.com/products/hx3d-keycap-cookies",
+      "name": "HX3D Keycap - Cookies",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/hx3d-keycap-guild-wars-2-raptor",
-      "name": "HX3D x Guild Wars 2 Keycap - Raptor",
+      "url": "https://hyperx.com/products/hx3d-keycap-safari-lion",
+      "name": "HX3D Keycap - Safari Lion",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/omen-gaming-laptop-16-ap0097nr",
-      "name": "OMEN Gaming Laptop 16-ap0097nr 16\", Windows 11 Home, AMD Ryzen™ AI 9, 32GB RAM, 1TB SSD, NVIDIA® GeForce RTX™ 5070, WQXGA, Shadow black",
+      "url": "https://hyperx.com/products/hx3d-spacebar-sakura",
+      "name": "HX3D Spacebar - Sakura",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "HyperX",
-      "url": "https://hyperx.com/products/omen-27-inch-qhd-180hz-gaming-monitor-omen-27q-g2",
-      "name": "OMEN 27 inch QHD 180Hz Gaming Monitor - OMEN 27q G2",
+      "url": "https://hyperx.com/products/hyperx-omen-max-45l-gaming-desktop-gt24-0963t-pc",
+      "name": "HyperX OMEN MAX 45L Gaming Desktop GT24-0963t PC, Windows 11 Home, Intel® Core™ Ultra 9, 64GB RAM, 2TB SSD, NVIDIA® GeForce RTX™ 5090, Shadow black glass",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/g2lu3amf",
-      "name": "USB 3.0 Extension Cable Male to Female 12 Inch",
+      "url": "https://iogear.com/products/gcs1808hkitu",
+      "name": "8-Port USB HDMI KVMP Switch with USB Cable Sets (TAA)",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/guh374",
-      "name": "SuperSpeed USB 3.0 4-Port Hub",
+      "url": "https://iogear.com/products/gcs1953",
+      "name": "3-Port 4K USB-C and DisplayPort KVMP Switch with Power Output",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/gwu637",
-      "name": "IOGEAR Universal Ethernet to Wi-Fi N Adapter",
+      "url": "https://iogear.com/products/gdp14rpt",
+      "name": "DisplayPort 1.4 8K Repeater",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/ghddvic4k3",
-      "name": "4K@30Hz HDMIÃ‚Â® (M) to DVI-D (M) Adapter Cable",
+      "url": "https://iogear.com/products/gus404",
+      "name": "4x4 USB 2.0 Peripheral Sharing Switch",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/gcs1808dpkitu",
-      "name": "8-Port USB PS/2 Combo VGA DisplayPort KVM Kit",
+      "url": "https://iogear.com/products/gcs1418taa4c-un",
+      "name": "8-Port Single View DisplayPort/HDMI Universal Secure KVM Switch Kit w/Audio and CAC Support",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/ghdc2102",
-      "name": "Ultra-High-Speed 10K HDMI Cable 6.6 ft.",
+      "url": "https://iogear.com/products/gcs1794mdpkit",
+      "name": "4-Port HDMI and Mini DisplayPort KVMP Kit",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/gcs1804",
-      "name": "4 Port KVMP Switch with USB 2.0 Hub and Audio",
+      "url": "https://iogear.com/products/gve440",
+      "name": "Cinema 4K DisplayPort HDBaseT-Lite Extender (TAA)",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/guh3c14",
-      "name": "HUB-C USB-C to 4-port USB-A Hub",
+      "url": "https://iogear.com/products/gcs1742",
+      "name": "2-Port DualView USB VGA KVMP Switch with cables (TAA Compliance)",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/gue305",
-      "name": "USB 3.0 BoostLinq - 16.4ft (5m)",
+      "url": "https://iogear.com/products/gue310",
+      "name": "USB 3.0 BoostLinq Active 33ft Extension Cable",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "IOGEAR",
-      "url": "https://iogear.com/products/gcs1808kitutaa",
-      "name": "8-Port USB PS/2 Combo VGA KVM Switch with USB KVM Cables (TAA)",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "IOGEAR",
-      "url": "https://iogear.com/products/g2l9302u",
-      "name": "4K Triple View DisplayPort Cable Kit with USB and Audio (TAA)",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "IOGEAR",
-      "url": "https://iogear.com/products/gcs1224taa4c",
-      "name": "4-Port Dual View DVI Secure KVM Switch w/Audio and CAC Support",
+      "url": "https://iogear.com/products/gdphdw6",
+      "name": "DisplayPort to HDMI Adapter",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "JLab",
-      "url": "https://www.jlab.com/products/go-pop-plus-gift-set-slate",
-      "name": "Go Pop+ Cloud Slate and Cloud Foam Tips Gift Set",
+      "url": "https://www.jlab.com/products/jbuds-lux-anc-graphite-jbuds-open-sport-2-black-bundle",
+      "name": "JBuds Lux ANC Graphite & JBuds Open Sport 2 Black Bundle",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "JLab",
-      "url": "https://www.jlab.com/products/go-cam-white",
-      "name": "GO Cam White",
+      "url": "https://www.jlab.com/products/jayden-ott-collection-card",
+      "name": "Jayden Ott Collection Card",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "JLab",
+      "url": "https://www.jlab.com/products/go-pop-plus-gift-set-white",
+      "name": "Go Pop+ Cloud White and Cloud Foam Tips Gift Set",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Keychron",
-      "url": "https://www.keychron.com/products/kailh-switch-set",
-      "name": "Kailh Switch Set",
+      "url": "https://www.keychron.com/products/v10-pc-plate",
+      "name": "V10 PC Plate",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Keychron",
-      "url": "https://www.keychron.com/products/keychron-v4-qmk-custom-mechanical-keyboard",
-      "name": "Keychron V4 QMK Custom Mechanical Keyboard",
-      "reason": "missing_product_structured_data"
-    },
-    {
-      "brand": "Keychron",
-      "url": "https://www.keychron.com/products/keychron-k14-wireless-mechanical-keyboard",
-      "name": "Keychron K14 Wireless Mechanical Keyboard",
-      "reason": "missing_product_structured_data"
-    },
-    {
-      "brand": "Keychron",
-      "url": "https://www.keychron.com/products/keychron-k6-wireless-mechanical-keyboard-uk-iso-layout",
-      "name": "Keychron K6 Wireless Mechanical Keyboard (UK ISO Layout)",
-      "reason": "missing_product_structured_data"
-    },
-    {
-      "brand": "Keychron",
-      "url": "https://www.keychron.com/products/keychron-premium-coiled-aviator-cable",
-      "name": "Keychron Premium Coiled Aviator Cable",
+      "url": "https://www.keychron.com/products/v10-aluminum-plate",
+      "name": "V10 Aluminum Plate",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Keychron",
-      "url": "https://www.keychron.com/products/mda-dye-sub-pbt-full-set-keycap-set-new-york",
-      "name": "MDA Dye-Sub PBT Full Set Keycap Set - New York",
+      "url": "https://www.keychron.com/products/low-profile-double-shot-pbt-keycap-set",
+      "name": "Low Profile Double Shot PBT LSA Keycap Set Version 1",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Keychron",
+      "url": "https://www.keychron.com/products/q4-aluminum-plate",
+      "name": "Q4 Aluminum Plate",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Keychron",
+      "url": "https://www.keychron.com/products/keychron-zinc-alloy-oem-artisan-keycap",
+      "name": "Keychron Metal Artisan Keycap",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Keychron",
+      "url": "https://www.keychron.com/products/q4-pc-plate",
+      "name": "Q4 PC Plate",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Keychron",
+      "url": "https://www.keychron.com/products/keychron-k3-ultra-slim-wireless-mechanical-keyboard-german-iso-de-layout-version-2",
+      "name": "Keychron K3 Ultra-slim Wireless Mechanical Keyboard (German ISO-DE Layout) - Version 2",
+      "reason": "missing_product_structured_data"
+    },
+    {
+      "brand": "Machenike Official Store",
+      "url": "https://global.machenike.com/ms/products/stars-x-13",
+      "name": "MACHENIKE Stars-X Gen 13 Intel Gaming Desktop",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/products/machcreatora",
-      "name": "Machcreator A Gen 10 Intel (15.6”) Laptop",
+      "url": "https://global.machenike.com/products/gqx25mws",
+      "name": "Machenike Creation GQX25MWS Gaming Desktop",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/g1",
-      "name": "G1 Gamepad Controller",
+      "url": "https://global.machenike.com/ms/products/f117-7",
+      "name": "Machenike F117-7 Gen 11 Intel (15.6 \") komputer riba permainan",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Machenike Official Store",
+      "url": "https://global.machenike.com/ms/products/m6",
+      "name": "Tetikus permainan ultralight m6",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/l16pro2023",
-      "name": "Machenike L16 Pro Komputer riba permainan Intel (16 \") Gen 13 Intel (16\")",
+      "url": "https://global.machenike.com/products/stars-v-13",
+      "name": "Machenike Stars-V Gen 13 Intel Gaming Desktop",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/products/l16a-ryzen-7000",
-      "name": "Machenike L16A AMD Ryzen 7000 Series (16”) Laptop",
+      "url": "https://global.machenike.com/ms/products/g6",
+      "name": "G6 Hall-effect Gamepad Controller",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "Machenike Official Store",
+      "url": "https://global.machenike.com/ms/products/m8",
+      "name": "M8 Gaming Mouse",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "Machenike Official Store",
+      "url": "https://global.machenike.com/products/mk32qg165s2",
+      "name": "Machenike MK32 Series - MK32QG165S2 Monitor",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/machcreatora-ryzen",
-      "name": "MachCreator A Gen 4 AMD (15.6 \") komputer riba",
+      "url": "https://global.machenike.com/ms/products/mk23fls1",
+      "name": "Machcreator Siri MK23 - MK23FLS1 Monitor",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/machcreatora-gen11",
-      "name": "Machcreator Komputer riba Gen 11 Intel (15.6 \")",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/l17-13",
-      "name": "Machenike L17 Gen 13 Intel (17.3”) Gaming Laptop",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/k500w",
-      "name": "Papan Kekunci Mekanikal K500W",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/gqx25aws",
-      "name": "Machenike Creation GQX25AWS Gaming Desktop",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/mk34qg165sc2",
-      "name": "Machenike Siri MK34 - MK34QG165SC2 Monitor",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Machenike Official Store",
-      "url": "https://global.machenike.com/ms/products/mk27qg170s2",
-      "name": "Machenike Siri MK27 - MK27QG170S2 Monitor",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MelGeek",
-      "url": "https://www.melgeek.com/products/made68-series-side-panel",
-      "name": "MADE68 Pro/Ultra/Real67 Side Panel",
-      "reason": "unsupported_or_accessory_product"
+      "url": "https://global.machenike.com/products/m8",
+      "name": "M8 Gaming Mouse",
+      "reason": "not_a_specific_product_page"
     },
     {
       "brand": "MelGeek",
       "url": "https://www.melgeek.com/products/made68-v2-ultra-light-guide-panels",
       "name": "MADE68 Ultra V2 Light Guide Panels",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MelGeek",
-      "url": "https://www.melgeek.com/products/melgeek-zero35-magnetic-switch",
-      "name": "MelGeek x TTC Zero35 Magnetic Switch",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3789,44 +3757,20 @@
     },
     {
       "brand": "MelGeek",
-      "url": "https://www.melgeek.com/products/melgeek-christmas-keycap-set",
-      "name": "MelGeek Christmas Keycap Set",
+      "url": "https://www.melgeek.com/products/made84-series-light-bar",
+      "name": "MADE84 Series Light Bar",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MelGeek",
-      "url": "https://www.melgeek.com/products/melgeek-viva63-transparent-keycap-set",
-      "name": "MelGeek VIVA63 Transparent Keycap Set",
+      "url": "https://www.melgeek.com/products/melgeek-x-ttc-flip-king-of-magnetic-white-switch",
+      "name": "MelGeek x TTC Flip King of Magnetic White Switch",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "MelGeek",
-      "url": "https://www.melgeek.com/products/made68-accessories-set",
-      "name": "MADE68 Pro/Ultra Accessories Set",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "MelGeek",
-      "url": "https://www.melgeek.com/products/centauri-series-decorative-accessories",
-      "name": "Centauri Series Decorative Accessories",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/green-xbox-series-x-fps-raider/",
-      "name": "GREEN XBOX SERIES X 'FPS RAIDER'",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/midnight-black-ps5-fps-raider/",
-      "name": "MIDNIGHT BLACK PS5 'FPS RAIDER'",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/purple-ps5-fps-predator/",
-      "name": "PURPLE PS5 'FPS PREDATOR'",
+      "url": "https://www.melgeek.com/products/made68-v2-ultra-side-panel",
+      "name": "MADE68 Ultra V2 Side Panel",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3837,20 +3781,26 @@
     },
     {
       "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/pink-xbox-series-x-fps-raider/",
-      "name": "PINK XBOX SERIES X 'FPS RAIDER'",
+      "url": "https://nagashock.com/product/starlight-blue-ps5-fps-raider/",
+      "name": "STARLIGHT BLUE PS5 'FPS RAIDER'",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/black-ps4-fps-wingman/",
-      "name": "JET BLACK PS4 'FPS WINGMAN'",
+      "url": "https://nagashock.com/product/blue-xbox-series-x-fps-raider/",
+      "name": "BLUE XBOX SERIES X 'FPS RAIDER'",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/ps5-inferno-fps-predator/",
-      "name": "PS5 ‘INFERNO’ FPS PREDATOR",
+      "url": "https://nagashock.com/product/fps-predator-rallied/",
+      "name": "PS4 FPS PREDATOR ‘RALLIED’",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "Nagashock Gaming",
+      "url": "https://nagashock.com/product/ps4-emerald-fang-fps-predator/",
+      "name": "PS4 ‘EMERALD FANG’ FPS PREDATOR",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3860,135 +3810,117 @@
       "reason": "unsupported_or_accessory_product"
     },
     {
-      "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/red-ps5-fps-predator/",
-      "name": "RED PS5 'FPS PREDATOR'",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/white-ps4-fps-wingman/",
-      "name": "WHITE PS4 'FPS WINGMAN'",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "Nagashock Gaming",
-      "url": "https://nagashock.com/product/orange-ps4-fps-predator/",
-      "name": "ORANGE PS4 'FPS PREDATOR'",
-      "reason": "unsupported_or_accessory_product"
+      "brand": "Razer",
+      "url": "https://www.razer.com/gaming-mice/razer-orochi-v2",
+      "name": "Razer Orochi V2: Lightweight Wireless Gaming Mouse | Razer United States",
+      "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Razer",
-      "url": "https://www.razer.com/hk-zh/gaming-headsets/razer-blackshark-v3-x-hyperspeed/RZ04-05421000-R3M1",
+      "url": "https://www.razer.com/hk-en/gaming-headsets/razer-blackshark-v3-x-hyperspeed/RZ04-05421000-R3M1",
       "name": "Razer BlackShark V3 X HyperSpeed",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Razer",
-      "url": "https://www.razer.com/gaming-keyboards/razer-ornata-v3/RZ03-04882000-R3M1",
-      "name": "Razer Ornata V3 Tenkeyless",
+      "url": "https://www.razer.com/au-en/gaming-mice/razer-viper-v3-pro/RZ01-05120500-R3M1",
+      "name": "Razer Viper V3 Pro Faker Edition",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Razer",
-      "url": "https://www.razer.com/hk-en/gaming-headsets/razer-kraken-kitty-v3/RZ04-06080100-R3M1",
-      "name": "Razer Kraken Kitty V3",
+      "url": "https://www.razer.com/gaming-keyboards/razer-huntsman-v3-pro-mini-8khz",
+      "name": "60% Competitive Gaming Keyboard - Huntsman V3 Pro Mini 8KHz | Razer United States",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Razer",
-      "url": "https://www.razer.com/gaming-mice/razer-cobra-hyperspeed",
-      "name": "Razer Cobra HyperSpeed: Lightweight Customizable Wireless Gaming Mouse | Razer United States",
+      "url": "https://www.razer.com/au-en/gaming-headsets/razer-blackshark-v2-x/RZ04-03240800-R3M1",
+      "name": "Razer BlackShark V2 X",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Razer",
-      "url": "https://www.razer.com/gaming-keyboards/pompompurin-razer-ornata-v3-tenkeyless/RZ03-04882500-RUEA",
-      "name": "Razer Ornata V3 Tenkeyless",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "Razer",
-      "url": "https://www.razer.com/gaming-mice/razer-naga-v3-pro",
-      "name": "MMO Wireless Gaming Mouse with Swappable Side Plates | Razer United States",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "Razer",
-      "url": "https://www.razer.com/gaming-mice/razer-deathadder-v3-hyperspeed/RZ01-05140100-R3U1",
-      "name": "Razer DeathAdder V3 HyperSpeed",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "Razer",
-      "url": "https://www.razer.com/au-en/gaming-headsets/razer-barracuda/RZ04-03790100-R3M1",
-      "name": "Razer Barracuda",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "Razer",
-      "url": "https://www.razer.com/pc/gaming-keyboards/blackwidow-line",
-      "name": "Razer Mechanical Keyboards - Razer BlackWidow Line",
-      "reason": "not_a_specific_product_page"
-    },
-    {
-      "brand": "Razer",
-      "url": "https://www.razer.com/hk-en/gaming-mice/razer-basilisk-v3-pro-35k/RZHB-250923-08",
+      "url": "https://www.razer.com/au-en/gaming-mice/razer-basilisk-v3-pro-35k/RZHB-250923-04",
       "name": "Razer Basilisk V3 Pro 35K",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Razer",
-      "url": "https://www.razer.com/gaming-mice/razer-naga-v3-pro/RZ01-05660100-R3U1",
-      "name": "Razer Naga V3 Pro",
+      "url": "https://www.razer.com/hk-zh/gaming-mice/razer-deathadder-v4-pro/RZ01-05330200-R3A1",
+      "name": "Razer DeathAdder V4 Pro",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "Razer",
-      "url": "https://www.razer.com/gaming-keyboards/razer-ornata-v3-tenkeyless",
-      "name": "Ergonomic Clicky Gaming Keyboard - Razer Ornata V3 Tenkeyless | Razer United States",
+      "url": "https://www.razer.com/au-en/gaming-mice/razer-basilisk-v3-pro-35k/RZ01-05240100-R3A1",
+      "name": "Razer Basilisk V3 Pro 35K",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "Razer",
+      "url": "https://www.razer.com/hk-zh/gaming-mice/razer-viper-v3-pro/RZ01-05120200-R3A1",
+      "name": "Razer Viper V3 Pro",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "Razer",
+      "url": "https://www.razer.com/gaming-keyboards/razer-huntsman-signature-edition/RZ03-05510100-R3M1",
+      "name": "Razer Huntsman Signature Edition",
+      "reason": "not_a_specific_product_page"
+    },
+    {
+      "brand": "Razer",
+      "url": "https://www.razer.com/gaming-mice/razer-viper-v4-pro",
+      "name": "Razer Viper V4 Pro: Ultra-Light, Ultra-Fast Wireless Esports Mouse | Razer United States",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "SteelSeries",
-      "url": "https://steelseries.com/gaming-keyboards/apex-pro-tkl-gen-3-blemishedbox",
-      "name": "Apex Pro TKL Gen 3 US - Blemished Box",
+      "url": "https://steelseries.com/gaming-mice/prime?mouseSize=fullSize&connectivityType=wired&model=Plus",
+      "name": "Prime+",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "SteelSeries",
-      "url": "https://steelseries.com/gaming-keyboards/apex-3?keyboardSize=tkl&keyboardLanguage=english&color=white",
-      "name": "Apex 3 TKL White - US",
+      "url": "https://steelseries.com/gaming-mice/aerox-5?color=black&connectivityType=wired",
+      "name": "Aerox 5",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "SteelSeries",
-      "url": "https://steelseries.com/gaming-keyboards/apex-pro?keyboardSize=fullSize&connectivityType=wired&keyboardLanguage=english",
-      "name": "Apex Pro US",
+      "url": "https://steelseries.com/gaming-mice/aerox-3-2022?color=onyx&connectivityType=wired",
+      "name": "Aerox 3 Onyx",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "SteelSeries",
-      "url": "https://steelseries.com/gaming-mice/aerox-3-wireless-gen-2?color=shadow",
-      "name": "Aerox 3 Wireless Gen 2 - Shadow",
+      "url": "https://steelseries.com/gaming-mice/aerox-3-2022?color=ghost&connectivityType=wireless",
+      "name": "Aerox 3 Wireless Ghost",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "SteelSeries",
-      "url": "https://steelseries.com/gaming-keyboards/apex-7?keyboardSize=tkl&switchType=blue-qx2-mechanical&keyboardLanguage=english&color=black",
-      "name": "Apex 7 TKL (Blue Switch) US",
+      "url": "https://steelseries.com/gaming-keyboards/apex-9?keyboardSize=mini&keyboardLanguage=english&color=black",
+      "name": "Apex 9 Mini - US",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "SteelSeries",
-      "url": "https://steelseries.com/gaming-keyboards/apex-7?keyboardSize=tkl&switchType=red-qx2-mechanical&keyboardLanguage=english&color=black",
-      "name": "Apex 7 TKL (Red Switch) US",
+      "url": "https://steelseries.com/gaming-mice/rival-600",
+      "name": "Rival 600",
       "reason": "not_a_specific_product_page"
     },
     {
       "brand": "TempoTec Audio",
-      "url": "https://www.tempotec.net/products/tempotec-v1-back-clip",
-      "name": "Back Clip for TempoTec Variations V1",
+      "url": "https://www.tempotec.net/cs/products/tempotec-march-iii-m3",
+      "name": "US plug TempoTec March III M3",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "TempoTec Audio",
+      "url": "https://www.tempotec.net/cs/products/tempotec-v3d-digital-audio-player",
+      "name": "TempoTec V3-D | Portable HiFi Digital Audio Player",
       "reason": "unsupported_or_accessory_product"
     },
     {
@@ -3999,38 +3931,32 @@
     },
     {
       "brand": "TempoTec Audio",
-      "url": "https://www.tempotec.net/cs/products/tempotec-serenade-x",
-      "name": "US plug TempoTec Serenade X",
+      "url": "https://www.tempotec.net/products/tempotec-v1-back-clip",
+      "name": "Back Clip for TempoTec Variations V1",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "TempoTec Audio",
-      "url": "https://www.tempotec.net/products/tempotec-sonata-hd-v",
-      "name": "Silver / Android version TempoTec Sonata HD V (Android version / iOS version）",
+      "url": "https://www.tempotec.net/cs/products/leather-case-for-tempotec-v6",
+      "name": "Protective case For TempoTec V6",
       "reason": "unsupported_or_accessory_product"
     },
     {
       "brand": "TempoTec Audio",
-      "url": "https://www.tempotec.net/products/tempotec-v1-hifi-music-player",
-      "name": "Variations V1 TempoTec Variations V1 HiFi Music Player",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "TempoTec Audio",
-      "url": "https://www.tempotec.net/products/tempotec-sonata-hd-iii-android-version-ios-version",
-      "name": "Android version TempoTec Sonata HD III (Android version / iOS version）",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "TempoTec Audio",
-      "url": "https://www.tempotec.net/products/protective-case-for-tempotec-variations-v1",
-      "name": "Protective case for TempoTec Variations V1",
-      "reason": "unsupported_or_accessory_product"
-    },
-    {
-      "brand": "TempoTec Audio",
-      "url": "https://www.tempotec.net/cs/products/tempotec-v3-im01",
+      "url": "https://www.tempotec.net/products/tempotec-v3-im01",
       "name": "TempoTec V3 Blaze+IM01",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "TempoTec Audio",
+      "url": "https://www.tempotec.net/cs/products/tempotec-v3-blaze",
+      "name": "Variations V3 Blaze TempoTec Variations V3 Blaze",
+      "reason": "unsupported_or_accessory_product"
+    },
+    {
+      "brand": "TempoTec Audio",
+      "url": "https://www.tempotec.net/cs/products/tempotec-v1-hifi-music-player",
+      "name": "Variations V1 TempoTec Variations V1 HiFi Music Player",
       "reason": "unsupported_or_accessory_product"
     }
   ]
