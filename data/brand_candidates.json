@@ -1815,13 +1815,13 @@
       "has_support_or_driver": true,
       "official_cue_hits": 6
     },
-    "origin": "中国",
+    "origin": "待确认",
     "discovered_at": "2026-09-11",
     "last_seen": "2026-12-19",
     "search_evidence": {
-      "query": "中国 机械键盘 厂商 官方网站",
-      "result_title": "机械键盘 - 机械师MACHENIKE官网-机械师笔记本,机械师游戏本,机械师台...",
-      "result_snippet": "MACHENIKE机械师官网，为您提供高品质,服务好,更畅快的游戏笔记本,游戏本,笔记本电脑，台式机电脑,机械键盘,游戏鼠标,电脑背包,智潮健康等电竞装备，努力打造全场景应用电竞体验品牌，为痛快,造发烧！,机械键盘"
+      "query": "游戏手柄 品牌 官网",
+      "result_title": "游戏手柄 - 机械师MACHENIKE官网-机械师笔记本,机械师游戏本,机械师台...",
+      "result_snippet": "MACHENIKE机械师官网，为您提供高品质,服务好,更畅快的游戏笔记本,游戏本,笔记本电脑，台式机电脑,机械键盘,游戏鼠标,电脑背包,智潮健康等电竞装备，努力打造全场景应用电竞体验品牌，为痛快,造发烧！ ,游戏手柄."
     },
     "status": "promoted",
     "promoted_at": "2026-09-13",
@@ -3591,13 +3591,13 @@
       "has_support_or_driver": true,
       "official_cue_hits": 4
     },
-    "origin": "中国",
+    "origin": "待确认",
     "discovered_at": "2026-09-12",
-    "last_seen": "2026-12-09",
+    "last_seen": "2026-12-19",
     "search_evidence": {
-      "query": "中国 游戏外设 新锐品牌 官网",
-      "result_title": "ROG官网 - ROG玩家国度｜ROG官方网站 | 只为超越",
-      "result_snippet": "存储设备 保护配件 散热器 游戏掌机 眼镜 ROG 宇宙的艺术 科技不息，战斗不止。 为每一位渴求制胜之力的玩家，ROG 玩家国度静候君临。 秉持永不停歇的创新精神，ROG 致力于为全球玩家和发烧友带来超乎想象的体验。"
+      "query": "游戏手柄 品牌 官网",
+      "result_title": "电竞 游戏手柄｜ROG - Republic of Gamers｜ASUS中国",
+      "result_snippet": "ROG雷切Pro 无线游戏手柄是 PC 及 Xbox 主机的理想选择。 ROG 雷切具备两个后侧按键、长短行程的左右发射键以及死区自定义，内置 ESS DAC 提供优质的音效，可自定义模拟游戏杆灵敏度和响应曲线。 ROG 雷切适用于 PC、笔记本电脑或 Xbox Series X|S 主机。"
     },
     "status": "candidate"
   },
@@ -7258,7 +7258,7 @@
     },
     "origin": "待确认",
     "discovered_at": "2026-09-19",
-    "last_seen": "2026-12-17",
+    "last_seen": "2026-12-19",
     "search_evidence": {
       "query": "声卡 DAC 品牌 官网",
       "result_title": "Questyle Official | High-End DACs & Headphone Amplifiers",
@@ -12137,6 +12137,111 @@
       "query": "hall effect keyboard brand official website",
       "result_title": "Flux Keyboard",
       "result_snippet": "Customise your keyboard with keyboard shortcuts relevant to each app. Presets for 37 popular apps/OS are included (see FAQ for full list) and our included utility makes it easy to make your own for any app."
+    },
+    "status": "candidate"
+  },
+  {
+    "brand": "Focusrite",
+    "domain": "focusrite.com",
+    "official_url": "https://focusrite.com/",
+    "score": 93,
+    "categories": [
+      "声卡",
+      "手柄",
+      "耳机/耳麦",
+      "配件",
+      "键盘"
+    ],
+    "product_page_count": 11,
+    "product_schema_page_count": 5,
+    "sample_product_pages": [
+      "https://focusrite.com/audio-interfaces",
+      "https://focusrite.com/categories/audio-over-ip/controllers",
+      "https://focusrite.com/categories/audio-over-ip/headphone-outputs",
+      "https://focusrite.com/categories/headphones-microphones",
+      "https://focusrite.com/categories/merchandise-accessories",
+      "https://focusrite.com/products/altitude-harmony",
+      "https://focusrite.com/products/klevgrand-percussion-bundle",
+      "https://focusrite.com/products/klevgrand-essentials-bundle-upgrade",
+      "https://focusrite.com/products/relab-essential-reverb-bundle",
+      "https://focusrite.com/compare-interfaces"
+    ],
+    "sample_product_names": [
+      "Audio Interfaces",
+      "Audio-over-IP Controllers",
+      "Headphone Outputs",
+      "Headphones and Microphones",
+      "Merchandise and Accessories",
+      "Altitude Harmony",
+      "Klevgrand Percussion Bundle",
+      "Klevgrand Essentials Bundle Upgrade",
+      "Relab Essential Reverb Bundle",
+      "Audio Interface Finder"
+    ],
+    "evidence": {
+      "has_contact_or_about": true,
+      "has_support_or_driver": true,
+      "official_cue_hits": 3
+    },
+    "origin": "待确认",
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "search_evidence": {
+      "query": "声卡 DAC 品牌 官网",
+      "result_title": "Focusrite | Audio Interfaces and Pro Audio Equipment",
+      "result_snippet": "Since the mid 80's, Focusrite has grown from a single commission from Sir George Martin into a brand found in countless world-class facilities and home studios worldwide. From the ISA 110 to Scarlett, RedNet, and now to ISA C8X, four decades have been driven by one constant: building tools that serve the music."
+    },
+    "status": "candidate"
+  },
+  {
+    "brand": "Dante",
+    "domain": "getdante.com",
+    "official_url": "https://www.getdante.com/",
+    "score": 65,
+    "categories": [
+      "声卡",
+      "手柄",
+      "耳机/耳麦",
+      "音箱/音响"
+    ],
+    "product_page_count": 12,
+    "product_schema_page_count": 0,
+    "sample_product_pages": [
+      "https://www.getdante.com/products/dante-enabled/dante-manufacturers-list/",
+      "https://www.getdante.com/products/adapters/dante-avio-adapters/",
+      "https://www.getdante.com/products/software-essentials/dante-controller/",
+      "https://www.getdante.com/products/software-essentials/dante-virtual-soundcard/",
+      "https://www.getdante.com/products/software-essentials/dante-studio/",
+      "https://www.getdante.com/products/software-essentials/dante-via/",
+      "https://www.getdante.com/products/network-management/dante-domain-manager/",
+      "https://www.getdante.com/products/network-management/dante-managed-api/",
+      "https://www.getdante.com/products/dante-enabled/",
+      "https://www.getdante.com/products/solutions-for-manufacturers/"
+    ],
+    "sample_product_names": [
+      "Dante Manufacturers & Software Developers",
+      "Meet Dante AVIO",
+      "Dante Controller",
+      "PC & MAC: Meet Dante",
+      "Dante Studio",
+      "Dante Via",
+      "Dante Domain Manager",
+      "Dante Managed API",
+      "Dante-enabled Product Catalog",
+      "Develop with Dante"
+    ],
+    "evidence": {
+      "has_contact_or_about": true,
+      "has_support_or_driver": true,
+      "official_cue_hits": 3
+    },
+    "origin": "待确认",
+    "discovered_at": "2026-12-19",
+    "last_seen": "2026-12-19",
+    "search_evidence": {
+      "query": "声卡 DAC 品牌 官网",
+      "result_title": "产品 | Dante",
+      "result_snippet": "了解旨在助您开发网络视听产品的 Dante 产品。 我们可根据您的需求提供芯片、模块、IP Core 和成熟的参考设计。 I would like to receive product notices, training and event information and Dante product marketing updates via email. Opt-out at any time. For further details, including about your rights, see our Privacy Policy."
     },
     "status": "candidate"
   }
