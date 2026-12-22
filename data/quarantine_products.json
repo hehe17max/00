@@ -96222,5 +96222,57 @@
         "needs_review": false
       }
     }
+  },
+  {
+    "quarantined_at": "2026-12-22",
+    "reason": "invalid_or_marketing_title",
+    "product": {
+      "brand": "LUMINKEY",
+      "brand_zh_cn": "LUMINKEY",
+      "name": "Titan Signature— 75% Hall Effect Magnetic Gaming Keyboard (TEKKUSAI X LUMINKEY)",
+      "category": "键盘",
+      "subcategory": "游戏耳机",
+      "status": "官网产品页已确认/参数待复核",
+      "verified": "官方页面自动发现",
+      "origin": "中国",
+      "market": "官网",
+      "first_seen": "2026-12-22",
+      "last_verified": "2026-12-22",
+      "last_checked": "2026-12-22",
+      "source": "https://www.luminkey.com/products/titan-signature",
+      "image_url": "https://www.luminkey.com/cdn/shop/files/Titan-75-_.6227.png?v=1796635971&width=1200",
+      "image_source": "https://www.luminkey.com/products/titan-signature",
+      "sources": [
+        {
+          "type": "official_product",
+          "url": "https://www.luminkey.com/products/titan-signature",
+          "tier": 110,
+          "checked_at": "2026-12-22",
+          "note": "new official product"
+        }
+      ],
+      "specs": {},
+      "spec_evidence": {},
+      "conflict": "",
+      "verification": {
+        "status": "official_discovered",
+        "confidence": 0.78,
+        "source_count": 1,
+        "conflicts": [],
+        "evidence": {
+          "product_schema": true,
+          "product_schema_count": 1,
+          "canonical_url": "https://luminkey.com/products/titan-signature",
+          "page_language": "en",
+          "official_url": "https://www.luminkey.com/products/titan-signature",
+          "source_priority": 110,
+          "sku": "",
+          "schema_brand": "LUMINKEY",
+          "official_catalog_listing": true
+        },
+        "quality_gate_version": "1.3",
+        "needs_review": true
+      }
+    }
   }
 ]
