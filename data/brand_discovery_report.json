@@ -2,17 +2,17 @@
   "date": "2026-12-26",
   "provider": "ddgs",
   "queries": [
-    "环诺 Huano 微动 官网",
-    "KBDfans 客制化 官网",
-    "游戏手柄 品牌 官网",
-    "鼠标垫 品牌 官网",
-    "声卡 DAC 品牌 官网",
-    "航插线 客制化 键盘 品牌",
-    "外设 收纳包 品牌 官网",
-    "中国 电竞外设 新品牌 鼠标 键盘 官方网站"
+    "腹灵 FL esports 键盘 官网",
+    "阿米洛 Varmilo 键盘 官网",
+    "狼派 机械键盘 官网",
+    "游狼 G-Wolves 鼠标 官网",
+    "机械师 Machenike 外设 官网",
+    "惠威 HiVi 耳机 官网",
+    "声丽 耳机 官网",
+    "索爱 蓝牙耳机 官网"
   ],
-  "results_scanned": 57,
-  "candidate_sites_checked": 16,
+  "results_scanned": 38,
+  "candidate_sites_checked": 7,
   "new_candidates": 0,
   "auto_promoted": 0,
   "approved_promoted": 0,
@@ -20,13 +20,23 @@
   "errors": [
     {
       "stage": "ddgs",
-      "query": "航插线 客制化 键盘 品牌",
-      "error": "error sending request for url (https://www.mojeek.com/search?q=%E8%88%AA%E6%8F%92%E7%BA%BF+%E5%AE%A2%E5%88%B6%E5%8C%96+%E9%94%AE%E7%9B%98+%E5%93%81%E7%89%8C) > operation timed out"
+      "query": "狼派 机械键盘 官网",
+      "error": "No results found."
     },
     {
       "stage": "ddgs",
-      "query": "中国 电竞外设 新品牌 鼠标 键盘 官方网站",
-      "error": "error sending request for url (https://www.mojeek.com/search?q=%E4%B8%AD%E5%9B%BD+%E7%94%B5%E7%AB%9E%E5%A4%96%E8%AE%BE+%E6%96%B0%E5%93%81%E7%89%8C+%E9%BC%A0%E6%A0%87+%E9%94%AE%E7%9"
+      "query": "机械师 Machenike 外设 官网",
+      "error": "No results found."
+    },
+    {
+      "stage": "ddgs",
+      "query": "惠威 HiVi 耳机 官网",
+      "error": "No results found."
+    },
+    {
+      "stage": "ddgs",
+      "query": "索爱 蓝牙耳机 官网",
+      "error": "No results found."
     }
   ]
 }
