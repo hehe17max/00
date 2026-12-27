@@ -1,18 +1,18 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "provider": "ddgs",
   "queries": [
-    "腹灵 FL esports 键盘 官网",
-    "阿米洛 Varmilo 键盘 官网",
-    "狼派 机械键盘 官网",
-    "游狼 G-Wolves 鼠标 官网",
-    "机械师 Machenike 外设 官网",
-    "惠威 HiVi 耳机 官网",
-    "声丽 耳机 官网",
-    "索爱 蓝牙耳机 官网"
+    "凯音 Cayin 音频 官网",
+    "拓品 Topping 声卡 解码器 官网",
+    "乂度 xDuoo 解码器 官网",
+    "海贝 HiBy 播放器 官网",
+    "天使吉米 Tanchjim 耳机 官网",
+    "宁梵 NF Audio 耳机 官网",
+    "阿思翠 Astrotec 耳机 官网",
+    "弱水时砂 耳机 官网"
   ],
-  "results_scanned": 38,
-  "candidate_sites_checked": 7,
+  "results_scanned": 45,
+  "candidate_sites_checked": 11,
   "new_candidates": 0,
   "auto_promoted": 0,
   "approved_promoted": 0,
@@ -20,23 +20,18 @@
   "errors": [
     {
       "stage": "ddgs",
-      "query": "狼派 机械键盘 官网",
-      "error": "No results found."
+      "query": "乂度 xDuoo 解码器 官网",
+      "error": "error sending request for url (https://www.mojeek.com/search?q=%E4%B9%82%E5%BA%A6+xDuoo+%E8%A7%A3%E7%A0%81%E5%99%A8+%E5%AE%98%E7%BD%91) > operation timed out"
     },
     {
       "stage": "ddgs",
-      "query": "机械师 Machenike 外设 官网",
-      "error": "No results found."
+      "query": "宁梵 NF Audio 耳机 官网",
+      "error": "error sending request for url (https://www.mojeek.com/search?q=%E5%AE%81%E6%A2%B5+NF+Audio+%E8%80%B3%E6%9C%BA+%E5%AE%98%E7%BD%91) > operation timed out"
     },
     {
       "stage": "ddgs",
-      "query": "惠威 HiVi 耳机 官网",
-      "error": "No results found."
-    },
-    {
-      "stage": "ddgs",
-      "query": "索爱 蓝牙耳机 官网",
-      "error": "No results found."
+      "query": "阿思翠 Astrotec 耳机 官网",
+      "error": "error sending request for url (https://www.mojeek.com/search?q=%E9%98%BF%E6%80%9D%E7%BF%A0+Astrotec+%E8%80%B3%E6%9C%BA+%E5%AE%98%E7%BD%91) > operation timed out"
     }
   ]
 }
